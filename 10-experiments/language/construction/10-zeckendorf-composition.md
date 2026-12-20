@@ -1,6 +1,6 @@
 # 10. Zeckendorf Composition
 
-> **Compound concepts are articulated as Zeckendorf decompositions of foundational words. Every integer position has a unique linguistic articulation as a sum of non-consecutive Fibonacci words.**
+> A positive numeral uses distinct, nonconsecutive Fibonacci positions beginning with $F_2=1$. The currently named positions through $F_8=21$ encode 1 through 33. Extending the alphabet extends the range.
 
 ---
 
@@ -45,20 +45,14 @@ The decomposition is also a *narrative*: each integer's structural fingerprint i
 ## All four standing properties respected
 
 - **Conservation:** the composition preserves $\Sigma$ — additive in arithmetic, narratively additive in language.
-- **Polarity:** each integer's polar partner is the negative integer, articulated by adding Vahk-prefix or polarity-marker.
+- **Polarity.** Signed numerals require a separate convention. The L5 rule covers unsigned numerals.
 - **Closure:** ✓ — central principle. No concept is externally posited; each is composed of internal atoms.
 - **Self-Reference:** the foundational atoms (Fibonacci words) are self-referentially generated; compositions inherit this.
 - **Internality of Relations:** the composition relation is internal (concatenation of words).
 
-## Comparison
-
-In linguistics, compound formation is a universal feature (German *Donaudampfschifffahrtsgesellschaft*, English *gentleman-in-waiting*, Sanskrit *bahuvrīhi*). Loshi's Zeckendorf composition is a structurally specific form: each compound is not arbitrary but *forced* by the Zeckendorf decomposition of the position it articulates.
-
 ## Transferability
 
-**Engages:** Closure + Self-Reference + Polarity + Zeckendorf-composition principle.
-
-**Prediction:** any language lens that articulates the framework's seed and admits non-foundational integer positions must compose them via a Zeckendorf-like principle. The compositions will *narrate* the structural prerequisites.
+The [normal-form proof](../../mathematics/arithmetic/construction/10-zeckendorf-composition.md) establishes the numeral result. Meanings in the last column are proposed narrative readings. [L5](13-the-genesis-text.md) supplies an ordering convention for reading them in context.
 
 ## What this enables
 

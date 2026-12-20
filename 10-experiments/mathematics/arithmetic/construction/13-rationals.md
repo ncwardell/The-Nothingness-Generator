@@ -15,7 +15,7 @@ Division was committed in topic 06 as the polar partner of multiplication. Divis
 
 ## Commitment
 
-None new. Closure forces the extension internally; the rationals are not externally posited.
+Require exact quotients for every nonzero integer denominator. The smallest field containing the integers then supplies the rationals.
 
 ## Construction
 
@@ -23,11 +23,11 @@ Division of integer $a$ by non-zero integer $b$ produces a value $a / b$. By the
 
 For most pairs $(a, b)$ with $b \neq 0$, $c$ is not in $\mathbb{Z}$ (e.g., $1 / 2$, $3 / 7$, $-5 / 4$).
 
-By [Closure](../../../../03-the-grammar/01-closure.md), these values cannot be externally posited. They must emerge internally. The internal mechanism is straightforward: each new value is constructed as a *pair* $(a, b)$ representing "$a$ divided by $b$," with equivalence under cancellation: $(a, b) \sim (ka, kb)$ for any non-zero integer $k$.
+Use pairs $(a,b)$ with $b\ne0$ and identify $(a,b)\sim(c,d)$ exactly when $ad=bc$. This includes cancellation and a simultaneous change of signs.
 
 The set of equivalence classes is the **rationals** $\mathbb{Q}$:
 
-$$\mathbb{Q} = \{ a / b : a, b \in \mathbb{Z}, b \neq 0 \} / \sim$$
+$$\mathbb{Q}=(\mathbb{Z}\times(\mathbb{Z}\setminus\{0\}))/\sim.$$
 
 Each rational is a structural composition of two integers (numerator and denominator), with the integers themselves being Zeckendorf compositions of Fibonacci atoms (and their polar reflections). So rationals are *compositions of compositions of self-referential atoms*. Internal at every level.
 

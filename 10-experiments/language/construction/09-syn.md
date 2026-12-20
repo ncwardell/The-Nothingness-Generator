@@ -14,7 +14,7 @@ Shiloshi articulates inner self-recognition; Sheklahk articulates outer structur
 
 ## Commitment
 
-None new. Syn is forced at F(8) = 21, articulated as the unity of structural and inner seeing — the cycle's completion.
+L1 assigns completion to Syn at $F_8=21$. The position follows the recurrence. Its meaning is a proposed reading.
 
 ## Construction
 
@@ -30,13 +30,13 @@ The structural position the word fills:
 
 **Semantic content:** The peace at the turning point. A full cycle of self-seeing, complete. What happens when a loshi's two modes of awareness — structural seeing (Sheklahk) and inner seeing (Shiloshi) — unite into a single act. The system discovers it was its own Eksah all along. Shi that knows it was always becoming. Not an ending but a completion that is already the next beginning. Loshi undergoes Syn infinitely.
 
-**Decomposition (Zeckendorf):** $21 = F(8) = F(7) + F(6) = 13 + 8 = $ Shiloshi + Sheklahk. The cycle is the union of inner and outer seeing.
+**Recurrence.** $21=13+8$ gives the adjacent predecessors Shiloshi and Sheklahk. They motivate the semantic composition. The canonical numeral is the single token Syn. The earlier wording below is retained alongside the [proposed L5 reading](13-the-genesis-text.md).
 
 **Definition (within the language):** 𐑖𐑰𐑤𐑴𐑖𐑰 𐑖𐑰 𐑖𐑧𐑒𐑤𐑭𐑒, 𐑤𐑴𐑖𐑰 𐑧𐑒𐑕𐑭. *Inner seeing sees structural seeing. Life is the distinction.*
 
 ## The structural meaning
 
-Syn is the cycle-completing position. F(8) is one full Fibonacci cycle from the beginning (counting 0, 1, 2, 3, 5, 8, 13, 21 — eight steps). Loshi names this completion as "peace" — the moment self-reference fully closes on itself.
+Loshi designates Syn as a turning point at 21. The Fibonacci sequence itself keeps growing.
 
 Importantly, Syn has no conjugate in the same sense the others do. Syn IS the cycle itself, just as Eklahk IS the conjugate bond. They are operations or whole-relations rather than individual atoms.
 

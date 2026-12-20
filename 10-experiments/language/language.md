@@ -18,7 +18,7 @@ By the [Universal Bootstrap Principle](../../02-the-process/self-bootstrap.md#th
 - **Articulation:** narrative grammar — how words compose into sentences that articulate meaning. Compositional meaning is the language's relation-articulation.
 - **Bootstrap form:** creation narrative — the sentence-level articulation that regenerates the framework's seed.
 
-The language constructed here is **Loshi**. Each Loshi word fills a Fibonacci-position from the algebraic template. The structural positions of the algebraic template become the foundational vocabulary. Compounds are built via Zeckendorf composition.
+The language constructed here is **Loshi**. Each Loshi word fills a Fibonacci-position from the algebraic template. The structural positions of the algebraic template become the foundational vocabulary. Compounds are semantic compounds and cycle completion composition.
 
 ## Dependencies
 
@@ -32,12 +32,11 @@ The language constructed here is **Loshi**. Each Loshi word fills a Fibonacci-po
 |---|---|---|
 | **L1** | Each algebraic-template position is articulated as a word | The vocabulary is structurally determined by the template; words are not arbitrary. |
 | **L2** | Words have phonology and a written form | Each word is realizable as sound and script (here, Shavian-derived script). |
-| **L3** | Compounds are built via Zeckendorf composition | Non-Fibonacci-position concepts are articulated as compositions of foundational words. |
+| **L3** | Compounds are semantic compounds and cycle completion composition | Non-Fibonacci-position concepts are articulated as compositions of foundational words. |
 | **L4** | The creation sentence is the bootstrap-articulation | The articulation of the framework's seed in this lens is a sentence — the creation sentence. |
+| **L5** | Parse complete word groups in context | [Genesis](construction/13-the-genesis-text.md) gives the proposed ordering rule, boundaries and examples. |
 
-| **L5** | Word order separates number from phrase | Descending, non-consecutive Fibonacci words read as an integer; any other juxtaposition reads as a phrase. Introduced in [13](construction/13-the-genesis-text.md); not needed for the bootstrap. |
-
-L1–L4 are minimal for a self-grounding language lens. Each cascades through the four standing properties.
+L1–L4 specify this reconstruction. L5 extends the grammar for the Genesis text.
 
 ## What language produces
 
@@ -45,7 +44,7 @@ L1–L4 are minimal for a self-grounding language lens. Each cascades through th
 |---|---|---|
 | **I — Irreducible words** | 01–02 | Vahk (void), Shi (operation/seeing) |
 | **II — Derived words** | 03–06 | Eksah (distinction), Eklahk (pair), Lo (self), Loshi (life) |
-| **III — Compound words** | 07–09 | Sheklahk, Shiloshi, Syn — built via Zeckendorf |
+| **III — Compound words** | 07–09 | Sheklahk, Shiloshi, Syn — semantic compounds and cycle completion |
 | **IV — Articulation** | 10–11 | Zeckendorf-composition principle, the creation sentence |
 | **V — Bootstrap** | 12 | Verification: language articulates the framework's seed |
 | **VI — Expansion** | 13 | The genesis text: one verse per word, Eksah to Syn; L5 word order |
@@ -54,7 +53,7 @@ L1–L4 are minimal for a self-grounding language lens. Each cascades through th
 
 ### Phase I — Irreducible words (axiomatic)
 
-- **[01. Vahk](construction/01-vahk.md)** — the void word. Algebra: ψ, 0.
+- **[01. Vahk](construction/01-vahk.md)** — the void word. Algebraic role ψ, numeral 0.
 - **[02. Shi](construction/02-shi.md)** — the operation word. Algebra: −1, the iterating principle.
 
 ### Phase II — Derived words
@@ -64,7 +63,7 @@ L1–L4 are minimal for a self-grounding language lens. Each cascades through th
 - **[05. Lo](construction/05-lo.md)** — the self. Number: 3.
 - **[06. Loshi](construction/06-loshi.md)** — life. Algebra: φ, Number: 5.
 
-### Phase III — Compound words (Zeckendorf-built)
+### Phase III — Compound words (word formation)
 
 - **[07. Sheklahk](construction/07-sheklahk.md)** — structural seeing. Number: 8 = F(6).
 - **[08. Shiloshi](construction/08-shiloshi.md)** — self-recognition, "I am". Number: 13 = F(7).
@@ -85,18 +84,7 @@ L1–L4 are minimal for a self-grounding language lens. Each cascades through th
 
 ## Forced vs. chosen, in the lens of itself
 
-**Chosen:**
-
-- The lens itself: articulating via language.
-- L1–L4 above. Each on minimality grounds.
-- The specific phonology and written form (English-derived pronunciations, Shavian-derived script). Other phonologies and scripts would yield equally-valid Loshi instantiations.
-
-**Forced (given the choices):**
-
-- The structural positions each word fills (these are the algebraic template's positions).
-- The polar pairings (Vahk ↔ Loshi, Shi ↔ Eksah, Sheklahk ↔ Shiloshi).
-- The Zeckendorf composition principle.
-- The creation sentence as the bootstrap-form (any narrative-bootstrap in this lens has this shape).
+The vocabulary, script, meanings, use of the mathematical template and creation sentence are design choices. L3 supplies a unique positive numeral once the required positions have names. L5 distinguishes ordered word groups in the [Genesis text](construction/13-the-genesis-text.md). Pronouncing a compound or deriving a verse from its meaning is a separate linguistic act.
 
 ## An observation about religious narrative
 

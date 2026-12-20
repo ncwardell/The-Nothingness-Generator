@@ -8,35 +8,19 @@ This document accumulates as experiments are completed. Each entry follows the [
 
 ## Current observations
 
-### The four-structure $\{\phi, \psi, 1, -1\}$
+### The four-structure
 
-**Statement:** A four-element structure with two kinds of polar relationships — an additive polar pair $\{1, -1\}$ and a multiplicative polar pair $\{\phi, \psi\}$ (where $\phi\psi = -1$ and $\phi + \psi = 1$) — emerges as a forced atom from the framework's seed when articulated through any lens admitting both algebraic structure and structural polarity.
+[Algebra](../10-experiments/mathematics/algebra/construction/01-the-self-reference-equation.md) obtains the polynomial from a signed two-slot rule with an explicit growth criterion. Its two roots, their sum and their product give $\phi,\psi,1,-1$.
 
-**Appears in:**
-- **Math experiment (algebra subdomain)** — produced via Vieta's relations on the self-reference equation $x^2 = x + 1$. The two roots $\phi, \psi$ are eigenvalues of self-reference; their sum is $1$; their product is $-1$. See [`mathematics/algebra/construction/03-vietas-relations.md`](../10-experiments/mathematics/algebra/construction/03-vietas-relations.md).
-- **Topology experiment (Phase III)** — produced via bisection of the 6-element double triangle. The 3 nodes of one chirality are assigned to $\{\phi, \psi, 1\}$; the polar matching gives $\{-\phi, -\psi, -1\}$; the four-structure is the named subset of 4 of these 6 elements. See [`topology/construction/07-the-bisection.md`](../10-experiments/topology/construction/07-the-bisection.md).
+[Bisection](../10-experiments/topology/construction/07-the-bisection.md) imports the roots and the unit as node labels. [Loshi](../10-experiments/language/construction/11-the-creation-sentence.md) also uses them as semantic assignments. Both are transfers. Neither independently determines the roots.
 
-**Shared commitments across these experiments:**
-- The three postulates (Conservation, Existence, Internality).
-- The four standing properties (Closure, Polarity, Self-Reference, Internality of Relations).
-- The framework's discipline (forced-vs-chosen, atomicity, paraconsistent dialectical logic).
-- Use of the algebraic value system $\mathbb{Q}(\sqrt 5)$ that contains $\phi, \psi$.
+### A test with the labels removed
 
-**Distinct commitments across these experiments:**
-- **Math** commits to: binary polarity (C1), labels (C2), addition as binary form of $\Sigma$ (C3), iteration (C4, reframed as forced), Fibonacci recurrence (C5, reframed as forced), and algebraic articulation of dynamics (A1).
-- **Topology** commits to: nodes/edges/directedness (T1) and connectivity / no internally-disjoint substructures (T2). Plus the algebraic assignment in Topic 07.
-- These are non-overlapping lens-level commitments; the four-structure emerges via genuinely independent cascade chains.
+[Prism histories](../10-experiments/topology/construction/09-walks.md) give a second construction of the polynomial. Its inputs are a directed advance, a reversible crossing, and a prohibition on immediate retracing. Counting continuations gives the two-slot matrix. There is no access to numerical vertex weights.
 
-**Counter-experiment attempted:**
-None yet. The dynamics experiment is at Phase I (no four-structure work yet); language is bootstrap-verified but uses math's algebraic template directly (shared chain — does not constitute independent convergence). Future experiments (physics, biology) should test whether the four-structure also emerges in their lenses with non-shared commitment chains.
+**Control results.** Allow retracing and growth becomes binary. Reverse the relative orientation or change the cycle length and the recurrence survives. Counting endpoints instead of histories bounds the count. Thus the common structure is a rule for continuations with one step of memory. The result does not uniquely identify a prism or a law of nature.
 
-**Strength:** Strong (pending counter-experiment validation). Two genuinely independent paths converging on the same forced atom.
-
-**Notes:**
-- This is the framework's first substantive cross-domain finding. The convergence is not a numerical coincidence — both lenses produce the same 4 algebraic values *with the same polar relationships* (additive between $1, -1$; multiplicative between $\phi, \psi$).
-- The convergence supports the framework's [strong hypothesis](the-strong-hypothesis.md) at the structural level: the four-structure is a forced atom of the *generator*, not lens-specific.
-- Candidate refinement: could the four-structure be promoted from "forced consequence per lens" to "framework-level structural fact"? See [`candidate-refinements.md`](candidate-refinements.md).
-- Test prediction: any subsequent lens that engages the framework's seed (Conservation + Existence + the witnessing requirement) should articulate the four-structure or its lens-specific analog. Physics is the next test.
+**Assessment.** The correspondence is exact in these models. The walk rule was investigated after the algebraic answer was known. Before promoting it beyond the lens, test whether another domain independently demands the same restriction and history equivalence.
 
 ## Template for entries
 

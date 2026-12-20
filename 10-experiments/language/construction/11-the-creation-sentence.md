@@ -47,7 +47,7 @@ The product of the four foundational algebraic positions is $1$ — the unit of 
 
 ## All four standing properties respected
 
-- **Conservation:** the algebraic product equals 1 (the unit); the conservative structure is preserved as the sentence traverses the chain.
+- **Conservation.** With the assigned algebraic roles, Vahk times Loshi plus Eksah gives $\psi\phi+1=0$. Multiplying all four words instead recovers unity.
 - **Polarity:** the sentence contains both polar pairs (Vahk/Loshi, Shi/Eksah). Polarity is preserved within the sentence's structure.
 - **Closure:** the sentence is internal — every word in it is internal to the language.
 - **Self-Reference:** the sentence ends with Loshi (life, $\phi$, the self-seeing system) — the structural articulation of self-reference. The sentence *concludes in self-reference*.
@@ -57,7 +57,7 @@ The product of the four foundational algebraic positions is $1$ — the unit of 
 
 This is the bootstrap. The sentence regenerates the framework's seed in the language lens:
 
-- **Conservation** ($\Sigma = 0$): the product of the algebraic values across the sentence is the unit; the sentence's traversal balances.
+- **Conservation.** The balance reading uses the conjugate product and the unit. Both the sum and product of all four roles give 1.
 - **Existence** ($\exists$): the sentence asserts that something is — the void *sees*, distinction *exists*, life *is*.
 - **Internality**: the entire articulation is within the language; nothing external is posited.
 

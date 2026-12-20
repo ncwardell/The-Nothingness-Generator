@@ -15,7 +15,7 @@ Several of this framework's foundational moves look like contradictions in this 
 - Complete description must include itself.
 - The totality has no exterior, yet must be articulable from within.
 
-Read through classical logic, the framework is incoherent. Read correctly, it is **dialectical**: the apparent contradictions are productive tensions, not failures.
+These are productive tensions. A zero sum with distinguished contributions, such as $1+(-1)=0$, is classically consistent. A literal contradiction would require both a proposition and its negation in the same sense. The framework chooses a dialectical method without needing to infer inconsistency from balance.
 
 ## The right kind of logic
 
@@ -49,27 +49,21 @@ The Nothingness Generator is one further articulation of this pattern. The techn
 Three implications:
 
 1. **A foundational paradox is not a refutation.** $\Sigma = 0 \wedge \exists$ is *acknowledged* as paradoxical. That is the framework's starting point.
-2. **Coherence is judged by productivity, not classical consistency.** Does the dialectic move? Does each apparent contradiction resolve into new structure? If yes, the framework is coherent in the relevant sense.
+2. **Test both productivity and validity.** For a literal contradiction specify the consequence relation and allowed inferences. For an ordinary mathematical claim check the proof in its stated domain.
 3. **Cross-domain productivity is the test.** If the same dialectical pattern unfolds productively across domains, the structure is doing work. If it only "fits" by post-hoc relabeling, it isn't.
 
 ## A concrete example
 
 The move from $\Sigma = 0 + \exists$ to **polarity** (the standing property in [the grammar](../03-the-grammar/02-polarity.md)).
 
-Classical logic: this is a contradiction unless compensating contribution exists; add the compensator and continue.
+In an additive model the remainder follows by splitting the sum, as shown in the polarity argument.
 
 Dialectical reading: the tension between Conservation and Existence is not eliminated by adding compensation. It is *expressed* as the standing requirement that compensation be present somewhere. The requirement *is* the form the tension takes once held. The dialectic does not resolve paradox; it *materializes* paradox into structure.
 
 ## What about Russell, Gödel, Tarski?
 
-The framework is unbothered by classical foundational results because it does not aspire to be a Hilbert-style formal system:
-
-- **Russell's paradox** would matter if the framework claimed consistent set theory. It does not.
-- **Gödel's incompleteness** would matter if the framework claimed full self-derivation from a finite axiomatization. It does not.
-- **Tarski's undefinability** would matter if the framework claimed full self-description. The framework instead *uses* this fact: [Closure](../03-the-grammar/01-closure.md) and [Self-Reference](../03-the-grammar/03-self-reference.md) make peace with the impossibility.
-
-These results clarify *what kind of project this is not*. They do not refute *what kind of project this is*.
+The reach of a formal limit depends on the system under consideration. Declaring that a totality includes its observers supplies neither unrestricted set comprehension nor a truth predicate nor a particular arithmetic proof system. Any proposed formal encoding must be checked against the hypotheses of the relevant theorem.
 
 ## Bottom line
 
-The framework operates in paraconsistent, dialectical, process-oriented logic. Its starting paradoxes are not bugs but the engine. Read with this understanding, the moves are coherent and the unfolding is rigorous within its own genre. Choosing classical logic to evaluate this framework is choosing the wrong instrument.
+Use the tension to generate questions. State the rules of each lens before calling an answer forced.

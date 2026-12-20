@@ -6,16 +6,11 @@
 
 ## Question
 
-Fibonacci (topic 08) is a self-referential dynamic running forward. By Polarity, every commitment has its polar partner. Backward iteration (topic 07) is iteration's polar partner. *What does Fibonacci look like under backward iteration?*
-
-## Dependencies
-
-- [07. Backward iteration](07-backward-iteration.md) — backward iteration is forced as iteration's polar partner.
-- [08. Fibonacci](08-fibonacci.md) — the forward dynamic recurrence.
+How far does the [selected recurrence](08-fibonacci.md) extend under the [inverse update](07-backward-iteration.md)?
 
 ## Commitment
 
-None. NegaFibonacci is forced by applying backward iteration to Fibonacci.
+Keep the same recurrence at every integer index. The two-slot map is bijective, so the backward values are unique.
 
 ## Construction
 

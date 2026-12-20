@@ -16,7 +16,7 @@
 
 ## The three postulates
 
-**Conservation** — $\Sigma = 0$. The totality sums to zero. The strongest non-vacuous symmetry constraint.
+**Conservation** — $\Sigma = 0$. The totality sums to zero. The unique fixed real total invariant under sign reversal.
 
 **Existence** — $\exists$. Something is, and is observed. The minimum commitment that defeats vacuity. Read in the strong sense: existence is constitutively observed.
 
@@ -46,7 +46,7 @@
 
 ## Meta-property
 
-**Self-bootstrap** — The generator is articulable as the generator running on the question of its own structure. Forced by Internality + Self-Reference. Demonstrates internal coherence and self-grounding; not classical self-proof.
+**Self-bootstrap** — Reconstructing the generator’s starting relations using the articulation developed within a lens. The [bootstrap check](../02-the-process/generative-availability.md#bootstrap-check) records imports and recovered structure.
 
 ## Levels of rigor
 
@@ -109,3 +109,14 @@
 **Prehension** — Whitehead: each occasion takes account of its predecessors by entering them. Cognate with the empathic mode.
 
 **Catuṣkoṭi** — Nāgārjuna's fourfold logic: (1) true, (2) false, (3) both, (4) neither. The classical example of a non-classical logic that handles paradox without explosion.
+
+
+## Terms used in the repaired constructions
+
+**Witness** — An internal comparison or relation through which a distinction can be registered. A separate witness node is a particular implementation.
+
+**Generative availability** — What can be constructed at a given articulation level using stated primitives and operations.
+
+**History** — A sequence of moves from a specified start. Different histories can end at the same position.
+
+**Relative orientation** — Agreement or opposition of two successor orders under an internal matching.

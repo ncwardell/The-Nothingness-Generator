@@ -15,7 +15,7 @@ Postulate. Not derived. Not provable from anything more primitive. The minimal c
 ## What it does
 
 - Rules out the empty set as a solution to [Conservation](conservation.md).
-- Requires the totality to contain at least one non-zero element.
+- Requires an articulated distinction, represented in the additive lens by at least one nonzero contribution.
 - Combined with Conservation, forces the standing property of [Polarity (weak form)](../03-the-grammar/02-polarity.md): non-zero contribution requires compensating contribution somewhere.
 - Combined with [Internality](internality.md), forces [Self-Reference](../03-the-grammar/03-self-reference.md): the existence is observed, and the observer is internal to the totality.
 
@@ -25,26 +25,13 @@ Existence alone is unconstrained. Anything could exist in any quantity. Without 
 
 ## What "is observed" means
 
-The postulate is sometimes written as bare $\exists$ (something exists) and sometimes as "something exists *and is observed*."
+Something is, and is observed. This formulation takes the occurrence of a distinction as primitive. The act of drawing it already supplies an instance. A runner who says “nothing is registered anywhere” has performed a registration.
 
-**These are genuinely different claims, and the framework does not choose between them.** The bare reading is **not articulable under [Internality](internality.md).** To assert that something exists *whether or not it is witnessed* is to assert something no internal act could establish — it requires a vantage outside the totality from which unwitnessed existence could be certified, and there is no such vantage. Bare $\exists$ is not a weaker option available to the framework; it is a claim that cannot be made from inside.
-
-So the observational form is not the stronger of two readings, adopted by preference. **It is the only form of the postulate that is statable at all** once Internality holds. This is the same constraint that governs the rest of the framework: what can be articulated is limited by what can be articulated *from within*, not by what would be pleasing or economical.
-
-By [Internality](internality.md), every observation is internal. Therefore: for the totality to *be* anything at all, it must distinguish itself within itself. *Being* and *being-witnessed* collapse into the same act once you forbid an outside.
-
-This is why the framework slides between "existence" and "observation" without apology — they are aspects of the same postulate. To exist is to be witnessed (because there is nowhere to exist *to* except internally to the totality). To be witnessed is to exist (because witnessing is the only mode of internal distinction).
-
-This is the framework's idealism, made explicit. A materialist alternative — "things exist whether or not anyone witnesses them" — would require an outside vantage from which to ground the existence. [Internality](internality.md) forbids that. So inside this framework, *existence is constitutively witnessed*.
+The idealist reading goes further and takes witnessing as constitutive of articulated existence. An internal observer can still infer an object it has never directly observed. The act of making such an inference and the putative object occupy different roles. [Internality](internality.md) locates the act within the same totality.
 
 ## Why this and not weaker
 
-Possible alternatives:
-
-- Empty totality — satisfies Conservation trivially. The framework collapses to nothing; no structure to discuss.
-- A single element existing — satisfies Existence but violates Conservation unless that element is zero, which is the empty case.
-
-So Existence in any non-trivial form *requires* polarity (by Conservation). The minimum content is a polar pair. This is what the postulate guarantees.
+Non-emptiness alone permits a singleton of weight zero. This postulate requires nontrivial distinction. Where arithmetic represents distinction by nonzero contribution, Conservation requires compensation. The distinction between an act, a nonzero value and a separate witness node will matter in [dynamics](../10-experiments/dynamics/dynamics.md).
 
 ## Why this and not stronger
 
@@ -69,4 +56,4 @@ In Plotinian terms, Existence is the One *as overflowing*: the productive charac
 - [Internality](internality.md) — paired postulate.
 - [Closure](../03-the-grammar/01-closure.md) — existence ensures the totality is non-empty, so closure has content to apply to.
 - [Polarity (weak form)](../03-the-grammar/02-polarity.md) — together with Conservation, forces compensating contribution somewhere.
-- [Self-Reference](../03-the-grammar/03-self-reference.md) — together with Internality, forces the witness-witnessed identity.
+- [Self-Reference](../03-the-grammar/03-self-reference.md) — together with Internality, places witness and witnessed within one totality.

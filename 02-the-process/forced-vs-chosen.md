@@ -36,11 +36,9 @@ Two levels exist (see [framework-level vs lens-level forcing](../03-the-grammar/
 
 The failure mode is claiming framework-level forcing when the actual forcing is lens-level. Each example below is **lens-level forced** but **not framework-level forced**:
 
-- **"The minimum stable witnessing topology must be a directed three-cycle."** Forced *within the [topology experiment](../10-experiments/topology/topology.md)* once nodes/edges/directedness (T1) are committed and the stability requirement is imported from dynamics. Not forced at the framework level — without the topology lens, there is no triangle.
-- **"Self-reference requires a Pythagorean form."** Forced *within the [math experiment's algebra subdomain](../10-experiments/mathematics/algebra/)* — the degenerate triple $i^2 + 1^2 = 0^2$ regenerates Conservation algebraically. Forced once A1 (algebraic articulation) is committed. Not forced at the framework level — without algebra, no Pythagorean form.
-- **"Time emerges from iterated self-application."** Forced *within [arithmetic](../10-experiments/mathematics/arithmetic/construction/06-iteration-and-time.md)* via Self-Reference at the operational level once iteration is articulable. Not forced at the framework level — the framework alone doesn't articulate time.
-
-Each is correctly forced within its lens. Honest articulation labels the level. Calling lens-level forcings "framework-level" overclaims; calling them "chosen" underclaims.
+- **A shortest directed witness cycle has three nodes.** The [cycle bound](../10-experiments/dynamics/construction/03-minimum-cycle-requirement.md) assumes finite closed witnessing, disallows self-links and reciprocal edges, and excludes witnessing between complements. Stability requires a separate test.
+- **The root sum cancels the root product.** This follows for [the chosen polynomial](../10-experiments/mathematics/algebra/construction/04-the-degenerate-triple.md). Changing its linear coefficient can break the identity. Rewriting it using an imaginary square requires an extension.
+- **Applications can be counted in order.** [Iteration](../10-experiments/mathematics/arithmetic/construction/06-iteration-and-time.md) supplies a sequence index. A physical clock needs its own interpretation.
 
 ## What "minimality" actually means
 
@@ -67,7 +65,7 @@ Everything past the framework-level boundary is structure-plus-commitments. With
 
 A framework that maintains forced-vs-chosen is:
 
-- **Defensible.** Skeptics can only reject the postulates or specific additional commitments. Both are clean targets.
+- **Defensible.** Readers can challenge a postulate, a choice of rules, or the reasoning that connects them to a result.
 - **Modular.** A specific commitment can be replaced and consequences re-traced, without disturbing the strict core.
 - **Re-applicable.** The same generator can be applied to new domains with different commitments suited to them.
 
@@ -78,3 +76,8 @@ A framework that conflates is:
 - **Easily dismissed.** The conflation reads as overclaiming; genuine content gets thrown out with the overclaim.
 
 The generator survives serious scrutiny only if this discipline is maintained.
+
+
+## Testing the alternatives
+
+Use [generative availability](generative-availability.md) to distinguish a restriction on the vocabulary from a consequence of the rules.

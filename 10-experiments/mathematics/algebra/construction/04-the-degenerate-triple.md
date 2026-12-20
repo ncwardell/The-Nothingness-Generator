@@ -14,7 +14,7 @@ Vieta's relations give $\phi + \psi = 1$ and $\phi\psi = -1$. *What happens when
 
 ## Commitment
 
-None. The identity is forced by combining Vieta's relations.
+Use the unweighted sum of the two Vieta quantities as the comparison. Its value then follows from the selected polynomial.
 
 ## Construction
 
@@ -73,7 +73,7 @@ Standard mathematics treats $\phi\psi + (\phi+\psi) = -1 + 1 = 0$ as a trivial V
 
 **Engages:** Conservation + Self-Reference (algebra regenerates the conservative postulate).
 
-**Prediction:** Any lens that produces an algebraic structure via self-reference articulates an analogous identity — the structure summing to its conservative reference.
+**Control.** For $x^2-2x-1$ the root sum is 2 and the product is $-1$. The same comparison returns 1. To test the interpretation in another lens, specify the two quantities and their normalization before evaluating them. See [the unit coefficient](10-the-unit-coefficient.md).
 
 ## What this enables
 

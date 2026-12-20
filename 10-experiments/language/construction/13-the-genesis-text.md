@@ -16,7 +16,9 @@ The [creation sentence](11-the-creation-sentence.md) articulates the first four 
 
 ## Commitment
 
-**L5 — word order separates number from phrase.** By Zeckendorf's theorem, an integer is written as Fibonacci words in *descending* order with no two consecutive. Any juxtaposition in that form reads as the integer; any other juxtaposition (ascending order, or consecutive positions) cannot be an integer and reads as a phrase. Chosen on minimality grounds: it disambiguates without adding a word or a particle.
+**L5 — proposed word-order convention.** Read a complete group bounded by punctuation or a sentence edge. A clause containing the verb Shi is narrative. For an isolated group of two or more positive numeral words, read an integer precisely when the Fibonacci indices strictly descend with gaps of at least two. Otherwise read a phrase. Do not split a failed numeral greedily into shorter numerals.
+
+A lone word keeps its lexical meaning in narrative context and denotes its value in numeric context. Without context it is ambiguous. Vahk alone denotes zero in numeric context and cannot pad a positive numeral. Shi carries a signed algebraic role but is never a digit. The single unit digit is Eksah at $F_2$. Adjacent predecessors may explain a word's formation while failing this numeral test.
 
 | Juxtaposition | Values | Reads as |
 |---|---|---|
@@ -25,7 +27,7 @@ The [creation sentence](11-the-creation-sentence.md) articulates the first four 
 | 𐑤𐑴𐑖𐑰 𐑤𐑴 *Loshi Lo* | 5, 3 — consecutive | the phrase "life, self" |
 | 𐑧𐑒𐑕𐑭 𐑤𐑴𐑖𐑰 *Eksah Loshi* | 1, 5 — ascending | the phrase "distinction, life" (the creation sentence's close) |
 
-Shi is not a Fibonacci-position word, so any sequence containing it is a sentence, never an integer.
+For example, *Lo Eksah* in isolation reads 4, while *Lo, Eksah* gives two separate groups. Neither a comma nor the verb can be erased in an attempt to form a numeral.
 
 ## The grammar of the creation sentence
 
@@ -39,7 +41,7 @@ The product and the sum of the sentence are both the unit. (This depends on read
 
 ## Construction
 
-Each verse is given in the three-layer form: Shavian, romanisation, word-for-word, poetic. Verses marked ⚠ are **proposed** — Lo, Sheklahk and Shiloshi have no in-language definition in their topics; the rest are taken from topics 02–09.
+Each verse is given in the four-layer form: Shavian, romanisation, word-for-word, poetic. Verses marked ⚠ are **proposed** — Lo, Sheklahk and Shiloshi have no in-language definition in their topics; the rest are taken from topics 02–09.
 
 **1. → Eksah (1)** — from [02](02-shi.md), [03](03-eksah.md)
 
@@ -100,16 +102,16 @@ inner-seeing sees structural-seeing, distinction life
 
 ## All four standing properties respected
 
-- **Conservation:** the creation sentence, the text's seed, closes to the unit in both sum and product.
+- **Conservation.** The imported identity $\psi\phi+1=0$ supplies a balance. The unit returned by both full-sentence readings is a separate result.
 - **Polarity:** each verse pairs a seer with a seen; verses 1, 4 and 6 are polarity folded onto one word.
-- **Closure:** every verse uses only words already derived by the verses before it.
+- **Closure.** Vahk and Shi are the starting vocabulary. Each verse uses those or words already articulated.
 - **Self-Reference:** the *X shi X* verses are self-reference stated directly; the final verse returns to the opening.
 - **Internality of Relations:** the only verb is Shi; every relation in the text is the language's own operation.
 
 ## Open
 
 - **Verse 3 (Lo) is the weakest.** Lo is "the singular pole insisted upon" — closer to a halt in seeing than to a seeing. It may want a different verb; this ties to whether *lo shi* ("self sees") is a passive "watching" distinct from active *shi*.
-- **Syn's definition in [09](09-syn.md)** reads *Loshi Eksah*, which under L5 is the integer 6. This text uses *Eksah Loshi*; 09 is unchanged until the reordering is accepted.
+- **Syn in [09](09-syn.md).** Its original close *Loshi Eksah* would read 6 as an isolated group under L5. The proposed *Eksah Loshi* preserves the phrase reading. Both versions remain visible for comparison.
 - **Algebraic closure past the creation sentence.** Only Vahk, Shi, Eksah and Loshi carry algebraic values ($\psi, -1, 1, \phi$); the later verses have no value to check. Whether Eklahk, Lo and the compounds have algebraic positions (e.g. as powers of $\phi$) is open.
 
 ## What this enables

@@ -10,7 +10,7 @@ From the three postulates alone, the standing properties of the totality are:
 
 - [**Closure**](01-closure.md) — the totality has no exterior. (Restatement of Internality.)
 - [**Polarity, weak form**](02-polarity.md) — non-zero contribution requires compensating contribution somewhere in the totality. (Conservation + Existence.)
-- [**Self-Reference**](03-self-reference.md) — any internal observation references something internal; complete description includes itself. (Internality + Existence-as-observation.)
+- [**Self-Reference**](03-self-reference.md) — any internal observation references something internal; an account of the whole includes the observing act. (Internality + Existence-as-observation.)
 - [**Internality of Relations**](04-internality-of-relations.md) — relations between elements of the totality are themselves internal to the totality. (Direct corollary of Internality applied to relational structure.)
 
 That is the entirety of the strictly-forced **framework-level** grammar — what holds of any totality satisfying the postulates, regardless of which lens articulates it.
@@ -21,11 +21,11 @@ The four standing properties above are forced **framework-wide**: they survive a
 
 Within a lens, the lens's commitments produce **additional forced consequences** — cascades of forced topics that follow once the lens admits its substrate and articulation. These lens-level forcings are real and binding *within the lens*, but they are contingent on the lens's commitments and do not appear at the framework level.
 
-Examples of lens-level forced cascades:
+Examples of lens-level consequences under [explicit availability rules](../02-the-process/generative-availability.md) follow.
 
-- **Math experiment.** Once arithmetic admits binary polarity (C1) and addition as the binary form of $\Sigma$ (C3), the chain through Fibonacci → integers → self-reference equation → $\phi, \psi$ → degenerate triple is forced. None of those structures is forced framework-wide; all are forced once the math lens's commitments are in place.
-- **Dynamics experiment.** Once the lens admits states and transitions over iteration, collapse pressure (unwitnessed polar pairs annihilate), two-node instability, and the minimum-cycle requirement are forced.
-- **Topology experiment.** Once the lens admits nodes, edges, and directedness — and imports the stability requirement from dynamics — the triangle as minimum stable directed 3-cycle is forced; the double triangle is forced by polarity at the structural level; the four-structure via double-triangle bisection is forced.
+- [Arithmetic](../10-experiments/mathematics/arithmetic/construction/08-fibonacci.md) restricts the form of a two-input update. Its growth and sign criteria select Fibonacci within that class.
+- [Dynamics](../10-experiments/dynamics/construction/03-minimum-cycle-requirement.md) separates the lower bound for a witness to a given pair from the minimum for a cycle with no immediate return.
+- [Topology](../10-experiments/topology/topology.md) adds matched opposite cycles. Counting admissible walks recovers a recurrence. Assigning the roots to nodes serves a separate purpose.
 
 Each experiment's chain documents its own lens-level forced cascade. The framework grammar (the four standing properties) does not absorb these — they remain lens-internal — but [cross-lens transferability](../15-cross-domain-analysis/transferability.md) connects them: a lens-level forced consequence that engages a structural feature shared with another lens is a candidate for finding the same consequence there in the other lens's vocabulary.
 

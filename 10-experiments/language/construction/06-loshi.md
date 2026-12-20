@@ -62,4 +62,4 @@ Words for "life" exist universally. Loshi is structurally specific: it is the F(
 
 ## What this enables
 
-Vahk, Shi, Eksah, Eklahk, Lo, Loshi — the foundational vocabulary is in place. Compounds (Zeckendorf-built) come next. The first compound is [07. Sheklahk](07-sheklahk.md).
+Vahk, Shi, Eksah, Eklahk, Lo, Loshi — the foundational vocabulary is in place. Semantic compounds come next. The first compound is [07. Sheklahk](07-sheklahk.md).

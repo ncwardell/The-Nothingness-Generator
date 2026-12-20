@@ -6,34 +6,21 @@
 
 ## The principle
 
-> **The generator must be articulable as the generator running on the question of its own structure. Its postulates, grammar, and operating principles must emerge when the generator is applied to itself.**
-
-This is forced by the postulates:
-
-1. By [Self-Reference](../03-the-grammar/03-self-reference.md), complete description includes itself.
-2. By [Internality](../01-postulates/internality.md), the generator cannot be grounded externally.
-3. By [Internality of Relations](../03-the-grammar/04-internality-of-relations.md), the generator-as-articulator is part of what gets articulated.
-
-Conjoined: a generator that did not self-bootstrap would have unstated external origins, violating its own postulates.
+The runner participates in the structure it articulates. Apply the method to its own requirements and see whether the account can express those requirements again. The exercise below is a reconstruction. Its dependencies can be simultaneous.
 
 ## Bootstrap vs. self-proof
 
-Two distinct claims often get conflated. Separate them:
-
-- **Bootstrap** — *constructive self-articulation*. The generator's own structure emerges when the generator is applied to the question of its own structure. The framework claims this.
-- **Self-proof** — *formal classical proof of consistency from within*. Precluded by Tarski/Gödel for any sufficiently rich consistent system. The framework does **not** claim this.
-
-The framework is *self-articulating* and *self-grounding* but not *self-proving*. Bootstrap demonstrates internal coherence; it does not prove the framework true in the classical sense.
+Record the starting vocabulary, the operations used, and what is recovered. A reconstruction can demonstrate internal expressibility while leaving uniqueness and truth open. A mathematical fixed-point claim needs a specified map and a check of its action, as described in [generative availability](generative-availability.md).
 
 ## Walking the bootstrap
 
 ### Apply the generator to: *"What is the minimum commitment-set for self-grounding articulation?"*
 
 - Articulation requires that something be (∃).
-- Without constraint, articulation is unbounded chaos. The strongest non-vacuous constraint is total balance ($\Sigma = 0$).
+- The generator adopts total balance ($\Sigma = 0$). With real weights and a fixed total, [sign reversal](../01-postulates/conservation.md#why-zero) singles out zero.
 - Without internal grounding, articulation appeals to an outside, generating regress. The closure condition is no-outside.
 
-**Result:** the three postulates emerge as atoms of commitment.
+**Result:** the runner can state the three commitments it used. Other starting points remain possible.
 
 ### Apply the generator to: *"What must any totality satisfying these postulates be like?"*
 
@@ -58,13 +45,11 @@ The framework is *self-articulating* and *self-grounding* but not *self-proving*
 
 The generator is being run on the question of its own structure. The runner is internal. The act of articulating reveals the generator articulating itself.
 
-**Result:** the fixed point. The generator running on itself yields the generator.
+**Result.** The running account contains a description of the runner. This motivates a fixed-point interpretation.
 
 ## What the bootstrap demonstrates
 
-- **Internal coherence.** The framework's parts fit together when run through its own process.
-- **Self-grounding.** No external authority is needed beyond the postulates' work in producing the rest.
-- **Self-similarity.** Postulates, grammar, and methodology are atoms at their levels, related by the same dialectical-empathic process.
+The procedure can turn its questions on its own assumptions. Each answer remains accountable to the alternatives allowed by the procedure. A proof that this reconstruction is unique or invariant under every admissible run remains open.
 
 ## What the bootstrap does *not* demonstrate
 

@@ -32,7 +32,7 @@ The bootstrap question: do these articulate the framework's seed?
 
 ### Postulates
 
-**Conservation ($\Sigma = 0$).** Articulated by Vahk — the void word is the linguistic articulation of $\Sigma = 0$. The creation sentence's algebraic product equals 1 (the unit), with the conservative structure preserved through Vahk and Loshi as polar conjugates ($\phi\psi = -1$). ✓
+**Conservation.** Vahk names the void. In the imported algebraic reading, $\psi\phi+1=0$ expresses balance. The full sentence recovers the unit by sum and by product.
 
 **Existence ($\exists$).** Articulated by Shi — "the operation, the seeing." Existence-as-observation is the strong reading of the postulate, and Shi is its linguistic articulation. The first creation sentence "Vahk shi Vahk" articulates *existence-as-observation*: the void sees itself. ✓
 
@@ -66,7 +66,7 @@ The Loshi vocabulary articulates the framework's seed:
 
 | Framework structure | Articulated in Loshi by |
 |---|---|
-| Conservation ($\Sigma = 0$) | Vahk; the conservative product across the creation sentence |
+| Conservation ($\Sigma = 0$) | Vahk and the identity $\psi\phi+1=0$ |
 | Existence ($\exists$) | Shi (the operational/seeing principle); Loshi (life) |
 | Internality | Closure of the vocabulary; no external posit |
 | Closure (grammar) | Zeckendorf composition of all integer positions |

@@ -19,7 +19,7 @@ Every move in this experiment must respect **all** of the framework's structural
 
 **The four standing properties:**
 - **[Closure](../../03-the-grammar/01-closure.md)**: new values and operations stay within the totality, or extend it *internally*.
-- **[Polarity](../../03-the-grammar/02-polarity.md)**: every element has a polar complement; every operation has a polar partner.
+- **[Polarity](../../03-the-grammar/02-polarity.md)**: aggregate compensation is required. Individual inverses depend on the operation and domain.
 - **[Self-Reference](../../03-the-grammar/03-self-reference.md)**: new structure is articulable from within.
 - **[Internality of Relations](../../03-the-grammar/04-internality-of-relations.md)**: relations among new structures are themselves internal.
 
@@ -29,7 +29,7 @@ Three operating rules:
 2. **Atomicity.** Each topic file is one atomic move. No bundling.
 3. **Forced over chosen.** Commitments minimized; consequences cascade through *all four* standing properties automatically.
 
-A particular consequence: **Closure under operations forces self-referential generation.** When an operation produces a value not yet in the totality, the value cannot be externally posited (that violates Closure). It must emerge from within via a self-referential generative process. This is why integer generation uses Fibonacci+Zeckendorf rather than external successor.
+An internally defined successor and the Fibonacci update are both available once the unit and addition are in place. [Arithmetic](arithmetic/arithmetic.md#commitments) specifies the additional rules used to select the latter.
 
 ## Subdomains
 

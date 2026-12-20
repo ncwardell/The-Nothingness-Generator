@@ -8,6 +8,14 @@
 
 The Nothingness Generator is a method for generating structure from three minimal postulates — Conservation ($\Sigma = 0$), Existence ($\exists$), and Internality (no outside) — by holding their productive tension and tracking what it requires. It is not a falsifiable physics theory and not a Hilbert-style formal system. It is structural metaphysics in the Pythagorean-Platonic lineage, articulated with the discipline of paraconsistent dialectical logic and tested by what it generates when applied across domains.
 
+## A worked example
+
+A pair can balance perfectly while its two members remain distinguishable to an internal witness. In a [worked comparison](10-experiments/topology/construction/08-the-bootstrap.md#what-can-the-third-node-actually-read), a witness can tell which pole shares its cycle. Counting the edges of each pole would leave them indistinguishable. The [prism](10-experiments/topology/construction/05-the-static-prism.md) then gives the runner two moves, following a witness edge or crossing to a polar partner.
+
+Allow either move but forbid immediately undoing a crossing. The numbers of histories of lengths zero through five are **1, 2, 3, 5, 8, 13**. [Counting those histories](10-experiments/topology/construction/09-walks.md) recovers the Fibonacci polynomial with every node weight hidden. Allow immediate returns and the counts double at every step. This is the difference a single rule makes.
+
+Read the [repair record](30-appendix/repair-record.md) for the scope of the revisions and [generative availability](02-the-process/generative-availability.md) for the distinction between a commitment and its consequences.
+
 ## The three postulates
 
 | | Postulate | Statement |
@@ -16,7 +24,7 @@ The Nothingness Generator is a method for generating structure from three minima
 | 2 | [Existence](01-postulates/existence.md) | $\exists$. Something is, and is observed. |
 | 3 | [Internality](01-postulates/internality.md) | Distinctions are sustained internally; no outside reference. |
 
-None can be derived. Each is necessary. Removing any one collapses the framework.
+The generator takes these three as starting commitments. Removing one changes the question it asks.
 
 ## What the postulates strictly force at the framework level
 
@@ -39,7 +47,7 @@ Five operating principles, plus one meta-property (see [the process](02-the-proc
 - **Identify atoms at every level** — first-principles thinking demands irreducibility at each scale.
 - **Run from within** — by Internality, the runner is internal; running is empathic, not external manipulation.
 
-Meta-property: **the generator self-bootstraps**. Applied to its own structure, it yields its own structure.
+Meta-property: **the generator self-bootstraps**. The runner can use the method to articulate its own starting commitments and operations.
 
 ## The honest claim
 
@@ -61,12 +69,8 @@ Reference: [`20-glossary/`](20-glossary/) for vocabulary, [`30-appendix/audit.md
 
 ## How the framework should be evaluated
 
-The framework makes claims at three levels of strength:
+- **Internal reconstruction.** Can the runner articulate the method and its own role? See [self-bootstrap](02-the-process/self-bootstrap.md).
+- **Transfer across lenses.** Can a receiving lens recover a relation with the target labels withheld? [Observations](15-cross-domain-analysis/observations.md) distinguishes assignments from derivations.
+- **Strong hypothesis.** Does every domain instantiate this structure? This remains open. The [vacuum study](10-experiments/physics/vacuum/vacuum.md) separates a physical production condition from a witness that resolves or sustains a distinction. The [Genesis text](10-experiments/language/construction/13-the-genesis-text.md) tests narrative expression.
 
-- **Weak (established):** the framework is internally coherent and self-grounding.
-- **Medium (established):** mathematics and language are bootstrap-verified as foundational lenses.
-- **Strong (open hypothesis):** the framework is the fundamental generator of reality. Every domain, when articulated, instantiates it.
-
-The strong claim is the framework's empirical research program. Test-lens experiments (physics, biology, etc.) are scientific proofs of the hypothesis — accumulated successful bootstraps across diverse lenses, with cross-lens transferability, would constitute strong evidence that the framework articulates real structure.
-
-The framework is therefore evaluated not by classical falsifiability, but by **persistent generative power across genuinely different lenses**, examined honestly under the [methodology](15-cross-domain-analysis/methodology.md). See [`15-cross-domain-analysis/the-strong-hypothesis.md`](15-cross-domain-analysis/the-strong-hypothesis.md) for the full empirical research program.
+Run `python3 checks/verify.py` from the repository root for the finite model checks. Their scope is documented in the [repair record](30-appendix/repair-record.md).

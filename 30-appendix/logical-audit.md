@@ -1,5 +1,7 @@
 # Logical Audit
 
+> Historical audit. For the current conclusions and the constructions that supersede earlier findings, see the [repair record](repair-record.md).
+
 *Internal consistency review of the generator. Findings are ordered by severity.*
 
 ---

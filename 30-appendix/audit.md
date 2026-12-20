@@ -1,5 +1,7 @@
 # Honest Audit
 
+> Historical audit. For the current conclusions and the constructions that supersede earlier findings, see the [repair record](repair-record.md).
+
 *What is cleanly factual, what is structural elegance, what is interpretive overlay — at the generator level.*
 
 ---

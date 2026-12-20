@@ -49,7 +49,7 @@ The substrate and articulation may live in separate subdomains (as arithmetic an
 
 ## The algebraic package as canonical template
 
-The arithmetic+algebra package is the framework's first bootstrap-verified lens. It is therefore the **canonical structural template** for every other lens. Numbers and operations in the package are not exclusively mathematical objects — they are structural positions that any lens fills with its own content.
+The arithmetic and algebra package is one template for other lenses. Declare imported positions such as a unit, polar pair or recurrence before evaluating a comparison. An independent test must also be run without the target labels. See [transferability](../15-cross-domain-analysis/transferability.md) and [observations](../15-cross-domain-analysis/observations.md).
 
 When generating a new experiment, don't start from scratch. Use the algebraic package as the template: identify what fills each position (polar pair, unit of distinction, zero, addition, iteration, Fibonacci-analog, self-reference equation, eigenvalues, bootstrap) in your lens. The shape is universal; the content is lens-specific.
 
@@ -78,10 +78,10 @@ The framework's individual bootstrap doesn't *require* any specific test lens to
 
 | Experiment | Module file | Type | Status |
 |---|---|---|---|
-| **mathematics** | [`mathematics.md`](mathematics/mathematics.md) | Foundational | Bootstrap-verified |
-| **language** | [`language.md`](language/language.md) | Foundational | Bootstrap-verified |
+| **mathematics** | [`mathematics.md`](mathematics/mathematics.md) | Foundational | Reconstruction available |
+| **language** | [`language.md`](language/language.md) | Foundational | Reconstruction available |
 | **dynamics** | [`dynamics.md`](dynamics/dynamics.md) | Foundational | Phase I complete (Topics 01–03) |
-| **topology** | [`topology.md`](topology/topology.md) | Foundational | Bootstrap-verified (Topics 01–08) |
+| **topology** | [`topology.md`](topology/topology.md) | Foundational | Conditional reconstruction and walk controls (01–09) |
 | **physics** | [`physics.md`](physics/physics.md) | Test | Initial port — Phase I in progress |
 | biology | *(planned)* | Test | Planned |
 
@@ -89,9 +89,9 @@ The framework's individual bootstrap doesn't *require* any specific test lens to
 
 **Language:** vocabulary (Loshi) as substrate, narrative composition as articulation. The bootstrap takes the form of a creation narrative.
 
-**Dynamics** *(Phase I complete):* states + transitions as substrate, persistence relations as articulation. Phase I articulates collapse pressure (Topic 01), two-node instability (Topic 02), and the minimum-cycle requirement (Topic 03) for stable witnessing structure. Provides the stability requirement that the topology experiment imports. Phases II (fixed-point analyses) and III (bootstrap) are planned.
+**Dynamics.** [Topics 01–03](dynamics/dynamics.md) distinguish a lost readout from physical decay and specify the conditions for the three-cycle lower bound.
 
-**Topology** *(bootstrap-verified):* nodes + edges + directedness as substrate, cycles + witnessing graphs as articulation. Phases I-III complete: triangle (minimum stable structure), chirality, double triangle, polarity at node level (forcing 6 elements), static prism (configuration), dynamic twisted strand (iteration trajectory), bisection (algebraic assignment), and bootstrap (verification with cross-lens convergence). The four-structure $\{\phi, \psi, 1, -1\}$ is produced by topology's bisection path AND by math's Vieta path — the framework's first substantive cross-domain convergence.
+**Topology.** Topics 01–08 specify a witness graph, matched prism, trajectories and an algebraic labeling. [Topic 09](topology/construction/09-walks.md) recovers the recurrence by counting histories without importing the labels. The controls separate the choice of walk rule from the geometry.
 
 **Physics:** observables (particle masses, fundamental constants) as substrate, dynamical laws and depth/coupling formulas as articulation. Imports the math+algebra package and (when articulated) the topology experiment's torus structures. Adds physics-specific commitments: torus topology, breathing dynamics, meeting-point lattice, depth/coupling structure for particles. The first scientific test of the [strong hypothesis](../15-cross-domain-analysis/the-strong-hypothesis.md).
 

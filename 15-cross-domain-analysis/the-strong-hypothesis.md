@@ -6,7 +6,7 @@
 
 ## The hypothesis
 
-> **The Nothingness Generator is the fundamental generator of reality. Every domain, when properly articulated, instantiates this same structural pattern. Test-lens bootstraps are the scientific proofs of this hypothesis.**
+> **The Nothingness Generator is the fundamental generator of reality. Every domain, when properly articulated, instantiates this same structural pattern. Test lenses investigate the reach of this claim.**
 
 This is the framework's strongest claim. It is a real claim about reality, not merely about the framework's internal coherence.
 
@@ -16,7 +16,7 @@ The framework's claims separate into three levels of strength:
 
 | Level | Claim | Status |
 |---|---|---|
-| **Weak** | The framework is internally coherent and self-grounding. | Established by [self-bootstrap](../02-the-process/self-bootstrap.md). |
+| **Weak** | The generator can articulate its own procedure. | [Reconstruction](../02-the-process/self-bootstrap.md) available. Formal uniqueness open. |
 | **Medium** | The framework can be articulated in foundational lenses (mathematics for relational structure, language for narrative). | Established by [mathematics experiment](../10-experiments/mathematics/) and [language experiment](../10-experiments/language/). |
 | **Strong** | The framework articulates *the* fundamental structure of reality; every domain instantiates it. | **Open.** Tested by test-lens experiments. |
 
@@ -59,35 +59,10 @@ For each candidate test-lens (physics, biology, music, ethics, social structure,
 
 The framework's [methodology](methodology.md) and [transferability](transferability.md) treatments specify how to distinguish real evidence from artifact.
 
-## What "scientific proof" means here
+## How to evaluate a proposed test
 
-The framework has explicitly stepped away from Popperian falsifiability (see [`00-orientation/logical-foundation.md`](../00-orientation/logical-foundation.md)). It does not claim to be falsifiable in the strict sense — a single experimental result cannot definitively refute it.
-
-But it does have a meaningful empirical research program in another sense:
-
-- **Accumulating evidence**: each successful test-lens bootstrap is one piece of evidence the framework is generative across domains.
-- **Convergence**: cross-lens transferability is convergent evidence that forced features are structural rather than lens-specific.
-- **Productivity**: a framework that consistently produces non-trivial agreements across diverse domains is empirically supported.
-
-This is closer to the standards of structural metaphysics, mathematical ontology, or theoretical physics's deeper claims (about the structure of reality) than to standard hypothetico-deductive falsification. But it is genuinely empirical in the sense that test-lens experiments either succeed or don't, and the pattern of successes/failures constitutes evidence.
+A successful encoding demonstrates expressibility. To test a physical claim, state in advance which quantity will be measured, what assumptions or fitted parameters enter, what comparison model is used and which outcome would count against the specific mapping. Track failed and ambiguous cases under the same rules as successful ones.
 
 ## Status of the hypothesis
 
-Currently:
-
-- **Self-grounding structure**: ✓ (level 1).
-- **Foundational lenses**: ✓ (mathematics and language bootstrap-verified; level 2).
-- **Test-lens experiments**: planned but not yet executed (level 3 in progress).
-- **Cross-lens transferability**: math/language show shared structural shape; more is needed for the strong hypothesis.
-
-**The strong hypothesis is articulated as a hypothesis. It is not established.** Whether the framework really is the fundamental generator of reality depends on what the test-lens experiments produce, examined honestly under the framework's [methodology](methodology.md).
-
-## What this means for ongoing work
-
-The framework's value at level 2 (humanly-establishable) is already real — a coherent self-grounding articulation of being is itself significant. But the framework's *significance* in the strongest sense — that it's the structural pattern of reality — depends on the empirical research program.
-
-Each test-lens experiment is therefore not just an exercise in applying the framework. It is a *scientific test* of the strong hypothesis. The discipline matters: post-hoc fitting, gestural standing-property checks, or hidden minimality bundling all weaken the evidence. Honest articulation under the framework's discipline is what makes the test-lens results count.
-
-This shifts the framework's stakes. At level 1, it's a coherent ontology. At level 2, it's a useful articulation tool. At level 3 — if the empirical research program succeeds — it would be a substantive claim about the structural nature of reality, on par with major scientific or philosophical positions.
-
-The work of the framework is now also the work of conducting that research program honestly.
+The [current observations](observations.md) include a conditional correspondence between graph histories and arithmetic, plus controls showing its limits. The [physics lens](../10-experiments/physics/physics.md) contains proposed comparisons. Universality remains open.

@@ -10,13 +10,13 @@ The sum of all that exists is zero. There is no net content of reality; the tota
 
 ## Status
 
-Postulate. Not derived. Not provable from anything more primitive. The strongest possible symmetry constraint a totality can satisfy.
+A starting commitment of the generator. It constrains the aggregate and leaves room for internal differences.
 
 ## What it does
 
 - Forbids the existence of unbalanced quantity.
 - Together with [Existence](existence.md), forces compensating contribution somewhere in the totality whenever any non-zero contribution is present (the standing property of [Polarity](../03-the-grammar/02-polarity.md)).
-- Makes "creation" structurally impossible as net addition. Anything that appears must appear with its compensating opposite. Creation is *bisection*, never *addition*.
+- Rules out net addition to the chosen total. The first cut represents a contribution together with its compensating remainder.
 
 ## What it does *not* do alone
 
@@ -26,33 +26,23 @@ Conservation alone is satisfied by the empty set. $\Sigma = 0$ over no elements 
 
 A reasonable objection: "$\Sigma = 0$ over what algebra, with what notion of summation?"
 
-The answer is structural, not evasive: **the algebra in which $\Sigma = 0$ is formally evaluable is itself something the framework generates, not something it presupposes.** Importing a pre-existing arithmetic to ground the postulate would be importing semantics from outside the totality, which [Internality](internality.md) forbids. The postulate has to be prior to the machinery that would let it be formally checked.
+At the framework level the postulate requires an account of total balance from each lens. Within an additive lens, specify the values being added, their composition and their zero. The [first cut](../03-the-grammar/02-polarity.md) works out the finite case. A mathematical description used to check a model does not put a new observer inside it. The runner must still account for the internal availability of any operation it uses.
 
-Read this way, $\Sigma = 0$ is not an equation in a fixed algebra. It is a **higher-order constraint on the space of possible internal articulations**: whatever algebra emerges from running the generator must close to zero. The arithmetic chain in [`10-experiments/mathematics/arithmetic/`](../10-experiments/mathematics/arithmetic/) is what cashes this out — building, from within, the first formal apparatus in which $\Sigma = 0$ becomes a specific equation. That arithmetic is one articulation; other lenses produce their own.
+## Why zero?
 
-Structurally this is the same opening as Hegel's *Logic*: pure being and pure nothing are indistinguishable precisely because the conceptual apparatus that would distinguish them has not yet been generated. Demanding it up front demands that the framework presuppose what it must derive.
+Suppose an additive lens with real weights requires one fixed total $c$, unchanged when the two sign conventions are interchanged. Reversing all signs sends $c$ to $-c$. Invariance gives $2c=0$, hence $c=0$. Conversely zero works. Thus zero is the unique **fixed total** compatible with this symmetry over the reals. This reasoning also works in any additive group where $2c=0$ implies $c=0$.
 
-## Why this and not weaker
+The fixed-total premise matters. A rule admitting either total $+1$ or $-1$ is symmetric as a set of possibilities. It chooses no unique total. Further, in arithmetic modulo two the nonzero element is its own negative. The postulate chooses balance even where symmetry by itself would settle less.
 
-Possible alternatives:
+## How much does balance leave open?
 
-- $\Sigma = c$ for some non-zero constant $c$ — but then $c$ must come from somewhere outside the totality, violating [Internality](internality.md). Or it is itself a content that must be balanced, returning us to $\Sigma = 0$ at one level up.
-- $\Sigma$ undefined / no global sum — but then no constraint, and structure is unconstrained, returning us to "anything goes."
+A model requiring matched opposite entries is more restrictive and still permits $(1,-1)$. Total balance also admits $(1,1,-2)$, which has no such matching. The generator commits to the aggregate first, leaving the way compensation is distributed to each experiment.
 
-$\Sigma = 0$ is the unique minimal nontrivial choice: the strongest constraint compatible with anything existing at all.
-
-## Why this and not stronger
-
-Possible alternatives:
-
-- All elements identically zero — equivalent to the empty set. Forbidden by [Existence](existence.md).
-- All elements paired into mutual annihilations and *resolved* — equivalent to the empty set after collapse. The framework explicitly *holds* the unresolved pairing as polarity.
-
-So $\Sigma = 0$ is the maximum constraint short of forbidding any structure at all.
+The empty collection, a single zero and two distinct entries with opposite weights all give the same sum. [Existence](existence.md) demands an articulated distinction. A zero reading by itself can neither supply nor erase it.
 
 ## In dialectical reading
 
-Conservation is the **negative pole** of the founding dialectic. It says: *nothing*. The totality is balanced to nothing; there is no net content. Held alone, it would dissolve all structure. Its productive function is to be the constraint against which Existence pushes — generating polarity, then witnessing, then everything.
+Conservation is the **negative pole** of the founding dialectic. It says: *nothing*. The totality is balanced to nothing; there is no net content. Existence asks how a distinction can remain available within that balance. This tension motivates the search for polarity and witnessing.
 
 In [Cusa's terms](../00-orientation/logical-foundation.md), Conservation is the *minimum* in the *coincidentia oppositorum* of minimum-and-maximum. It is the void as a structural principle, not as a non-being.
 

@@ -23,14 +23,14 @@ Each subdomain is portable: other subdomains import it via its module file.
 
 | Subdomain | Module file | What it articulates |
 |---|---|---|
-| **Vacuum** | [`vacuum/vacuum.md`](vacuum/vacuum.md) | The ground state: virtual particles as unwitnessed polar pairs; the vacuum as undifferentiated $\Sigma = 0$; real particles as the witnessed case |
+| **Vacuum** | [vacuum.md](vacuum/vacuum.md) | Balance, distinguishability and the physical conditions for pair production |
 | **Spacetime** | [`spacetime/spacetime.md`](spacetime/spacetime.md) | The arena: breathing torus + dynamics + spin |
 | **Spectrum** | [`spectrum/spectrum.md`](spectrum/spectrum.md) | Particle structure: meeting points, depth/coupling, mass equation |
 | **Forces** | [`forces/forces.md`](forces/forces.md) | Coupling structure: Lagrangian, gauge group, force couplings |
 
 The natural dependency chain:
 
-- **Vacuum** depends on math+algebra and the [dynamics](../dynamics/dynamics.md) persistence-and-collapse layer. Provides the ground state and its content. It is a *structural* overlay (no numerical prediction), and the framework's cleanest qualitative contact with physics.
+- **Vacuum** uses [dynamics](../dynamics/dynamics.md) to distinguish production, registration and persistence.
 - **Spacetime** depends only on math+algebra. Provides the arena.
 - **Spectrum** depends on spacetime. Provides what inhabits the arena.
 - **Forces** depends on spacetime and spectrum. Provides how things interact.
@@ -47,52 +47,32 @@ In addition to each subdomain's specific commitments, physics overall commits to
 
 This commitment makes physics a *test* lens rather than a *foundational* lens: it claims the framework articulates real reality, not just internal coherent structure.
 
-## Forced vs. chosen, at the physics level
-
-**Chosen at the physics top-level:**
-
-- The lens itself: articulating physics through the framework.
-- The decision to organize into the three subdomains above (other organizations are conceivable).
-- P0 (treating physics as observable, not merely formal).
-
-**Forced (given the lens choice):**
-
-- The subdomain-level commitments (each subdomain's individual commitments are forced once the subdomain is committed).
-- The numerical predictions follow from the commitments + assignments in each subdomain.
-
 ## Honest assessment
 
-This experiment is one of the framework's primary scientific tests of the [strong hypothesis](../../15-cross-domain-analysis/the-strong-hypothesis.md). The framework predicts numerical agreements with physical constants at $10^{-4}$ to $10^{-2}$ levels of precision. The predictions follow from the depth/coupling structure of the experiment's articulation:
+P0 makes the mappings answerable to observation. Each subdomain must still choose and justify its assignments. The following are inherited numerical comparisons with rounded reference values. The relative discrepancies are computed from the displayed numbers. They do not account for uncertainty, parameter selection, alternative fits or the energy scale and scheme of a coupling. Treat these as research targets pending a reproducible derivation and independent data check.
 
-| Quantity | Predicted | Measured | Error |
+| Quantity | Model value | Reference in earlier draft | Relative discrepancy |
 |---|---|---|---|
-| $1/\alpha$ | 137.0362 | 137.036 | $1 \times 10^{-4}\%$ |
+| $1/\alpha$ | 137.0362 | 137.036 | $1.46 \times 10^{-4}\%$ |
 | $\sin^2\theta_W$ | 0.23120 | 0.23121 | $0.004\%$ |
 | $\alpha_s$ | 0.11793 | 0.1179 | $0.03\%$ |
-| $m_\mu/m_e$ | 206.7696 | 206.7683 | $6 \times 10^{-4}\%$ |
-| $m_\tau/m_e$ | 3477.28 | 3477.23 | $1.5 \times 10^{-3}\%$ |
+| $m_\mu/m_e$ | 206.7696 | 206.7683 | $6.29 \times 10^{-4}\%$ |
+| $m_\tau/m_e$ | 3477.28 | 3477.23 | $1.44 \times 10^{-3}\%$ |
 | $m_W/M_P$ | $7.0 \times 10^{-18}$ | $6.6 \times 10^{-18}$ | $6\%$ |
 
-These are real numerical agreements. They are *positive evidence* for the strong hypothesis when produced under the framework's discipline — but only insofar as:
-
-- The commitments are explicit (not bundled or hidden).
-- The depth/coupling assignments are independently defensible (not curve-fitted).
-- The standing-property checks are rigorous (not gestural).
-- Each subdomain's bootstrap verifies cleanly.
-
-Each topic file in this experiment must hold to that discipline: bundled minimalities and gestural justifications must be unbundled and made structurally explicit; commitments must be named clearly; standing-property checks must be rigorous; assignments must be defended on independent structural grounds.
+For each future comparison, freeze the formula and fitted inputs, specify the observable and reference, and report results on withheld cases including misses. A [vacuum witness criterion](vacuum/construction/03-pair-production-and-the-third-body.md) likewise needs a case that could distinguish its predictions from ordinary kinematics.
 
 ## Status
 
 Initial port in progress.
 
-- **Vacuum** — articulated (Topics 01–04). Structural overlay of QFT virtual particles onto the polar-pair machinery; makes no numerical prediction. Bootstrap pending (coincides with the dynamics Phase III bootstrap read physically).
+- **Vacuum** — Topics 01–04 compare proposed witness roles with physical observables. Quantitative bootstrap open.
 - **Spacetime** — Phase I in progress. Topic 01 (the breathing torus) articulated. Topics 02–03 planned.
 - **Spectrum** — module file in place. Topics planned.
 - **Forces** — module file in place. Topics planned.
 
 ## What the physics-level bootstrap looks like
 
-When all three subdomains have their construction chains complete and individual bootstraps verified, a top-level physics bootstrap can be articulated: how the combined spacetime+spectrum+forces package regenerates the framework's seed in physical-equation vocabulary. The physics-level bootstrap is the highest-level verification for this experiment.
+A physics bootstrap would need to recover the proposed balance and witness relations from the four subdomains while recording each input used to construct them.
 
 This will be a topic file at the physics top level once the subdomains are complete.
