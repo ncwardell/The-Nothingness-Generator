@@ -1,0 +1,10 @@
+name = "generator"
+version = "0.1.0"
+defaultTargets = ["Proofs"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.**"]

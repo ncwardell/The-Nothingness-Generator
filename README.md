@@ -10,6 +10,8 @@ The Nothingness Generator is a method for generating structure from three minima
 
 ## A worked example
 
+[Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.
+
 A pair can balance perfectly while its two members remain distinguishable to an internal witness. In a [worked comparison](10-experiments/topology/construction/08-the-bootstrap.md#what-can-the-third-node-actually-read), a witness can tell which pole shares its cycle. Counting the edges of each pole would leave them indistinguishable. The [prism](10-experiments/topology/construction/05-the-static-prism.md) then gives the runner two moves, following a witness edge or crossing to a polar partner.
 
 Allow either move but forbid immediately undoing a crossing. The numbers of histories of lengths zero through five are **1, 2, 3, 5, 8, 13**. [Counting those histories](10-experiments/topology/construction/09-walks.md) recovers the Fibonacci polynomial with every node weight hidden. Allow immediate returns and the counts double at every step. This is the difference a single rule makes.

@@ -1,0 +1,34 @@
+import Lean
+import Proofs
+
+open Lean
+
+-- Reject additional foundational assumptions, including sorryAx and native proofs.
+run_cmd do
+  let env ← getEnv
+  let mut total := 0
+  for mod in env.header.moduleNames do
+    unless (`Proofs).isPrefixOf mod do continue
+    let some idx := env.getModuleIdx? mod | throwError "missing module {mod}"
+    for name in env.header.moduleData[idx.toNat]!.constNames do
+      let some decl := env.find? name | throwError "missing declaration {name}"
+      if decl.isAxiom then throwError "local axiom {name}"
+      if decl.isTheorem then
+        total := total + 1
+        for ax in ← collectAxioms name do
+          unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
+            throwError "unapproved axiom {ax} in {name}"
+  for name in #[`Generator.lowerBound, `Generator.Model.distinct,
+                `Generator.Model.exhaustive, `Generator.Model.rotate,
+                `Generator.Model.exchange, `Generator.Model.prism,
+                `Generator.Prism.attainable, `Generator.Prism.connected,
+                `Generator.onlyRetrace, `Generator.count,
+                `Generator.Seeing.twoStep, `Generator.Seeing.mediated,
+                `Generator.Seeing.openCount, `Generator.Seeing.allEdges,
+                `Generator.Seeing.sameCounts, `Generator.Balance.cut,
+                `Generator.Balance.fixedTotal, `Generator.Balance.relative,
+                `Generator.Balance.distinguishes, `Generator.Balance.alternating,
+                `Generator.Balance.inverse, `Generator.Balance.unit] do
+    unless (env.find? name).any (·.isTheorem) do
+      throwError "missing theorem {name}"
+  logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

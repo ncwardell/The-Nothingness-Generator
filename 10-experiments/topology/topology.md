@@ -4,6 +4,8 @@ The experiment separates the relations that balance an element from the relation
 
 ## Commitments
 
+The construction below starts with a witness policy. An [alternative proof in Lean](../../formal/README.md) derives the minimum prism from equal status, detectable order and a fork in a finite two-operation system. It makes the two starting points separately testable.
+
 | Rule | Admitted structure | Consequence |
 |---|---|---|
 | T1 | Directed witness edges under the [D3 policy](../dynamics/construction/03-minimum-cycle-requirement.md) | A shortest witness cycle has length three |

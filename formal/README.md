@@ -1,0 +1,61 @@
+# What Lean verifies
+
+Run from the repository root with Lean 4.19.0 and Python 3.10 or newer.
+
+```sh
+bash formal/check.sh
+python3 checks/verify.py
+python3 checks/homogeneous.py
+```
+
+The Lake project uses Lean's standard library. [The workflow](../.github/workflows/lean.yml) runs on pushes, pull requests and manual dispatch. It checks the formal statements below. Changes to prose, the proposed meanings of words and numerical agreement with nature still require review.
+
+## A new route to the prism
+
+Can an observer tell, just from the final position, in which order two operations occurred? Consider the smallest system with these properties.
+
+1. There are finitely many positions and two deterministic, total moves.
+2. Positions have equal status. For every x and y there is a map taking x to y that commutes with both moves. Ordinary transitivity by label-preserving symmetries suffices. Mere equality of degrees is weaker.
+3. Order is detectable. At some position, doing the moves in opposite orders gives different results.
+4. There is a fork. After some first move, either move can follow without immediately returning to the starting position.
+
+The last condition is local. A demand for unbounded branching of histories without immediate returns would imply it, since without a fork every first move has at most one continuation at every step.
+
+**Theorem.** Every such system has at least six positions. At six, after naming the operations appropriately, the six positions form two matched triangles with opposite rotation. No separate assumption of connectivity, inverse moves, triangle size or handedness enters the lower bound or classification.
+
+### How it works
+
+A transformation commuting with both moves transports any equality of move sequences at one position to every position. Each move is onto because its image can be transported anywhere. Finiteness then makes it one-to-one. The fork lets us name a move R whose square differs from the identity. Call the other P.
+
+Take any x. The three positions x, Rx, R²x are distinct. So are Px, RPx, R²Px. If these triples overlapped, a map taking x to Rx would act like R at their shared point. Cancelling the matching powers of R would give PRx = RPx, contradicting order detection. This gives six distinct positions.
+
+When those positions exhaust the system, R must close each triple. Crossing after an advance cannot land on the first triple, on Px, or on RPx. Only R²Px remains. Applying the same restrictions to a second crossing gives P²x = x. Consequently R³ = P² = I and PRP = R⁻¹. These equations and the six distinct names specify both moves everywhere. A concrete example witnesses attainability.
+
+**Counting choice.** Count each allowed history separately and reject immediate returns. Only PP returns in two steps, hence the count of length n from any fixed start is F(n+2). Include all immediate returns and the binary choice instead gives 2ⁿ. Counting endpoints caps the result at six. Neither counting convention is a consequence of balance alone.
+
+### Why keep the hypotheses?
+
+- Without order detection, on four positions take R to add one and P to add two modulo four. They commute, admit a fork, and translations act transitively.
+- Without a fork, on the six-position prism take the two moves P and RP. Both are involutions, they fail to commute, and the original symmetries still preserve them. A step cannot be followed by itself under the no-return rule.
+- Without equal status, take three positions, R cycling 0,1,2 and P exchanging 0 and 1 while fixing 2. The moves fail to commute. From 1 advance to 2, then either move avoids immediately returning to 1.
+- Without minimality, a matched pair of counter-rotating squares also meets the stated hypotheses. The postulates alone do not select six.
+
+## Claim register
+
+| Source | Lean declarations | Scope |
+|---|---|---|
+| [Minimal](Proofs/Minimal.lean) | Generator.lowerBound, Model.distinct, Model.exhaustive, Model.rotate, Model.exchange, Model.prism | Arbitrary finite systems as defined above. Model names one move using orient. |
+| [Concrete prism](Proofs/Minimal.lean) | Prism.attainable, Prism.connected | An explicit six-position witness and reachability. |
+| [Histories](Proofs/Minimal.lean) | onlyRetrace, count | Actual two-step returns and the history count for every natural length at minimum size. |
+| [Seeing](Proofs/Seeing.lean) | Seeing.twoStep, mediated, openCount, allEdges, sameCounts | Given VV, VD, DV, the only two-edge DD path goes through V. Four endpoint pairs support five histories. Making DD primitive permits 2ⁿ strings. |
+| [Balance](Proofs/Balance.lean) | Balance.cut, fixedTotal, relative, distinguishes, alternating, inverse, unit | Integer balance and sign, reversibility and the quadratic sign flip for all integer k. The extra equality k − 1 = 0 selects k = 1. |
+
+The language result specifies a graph. Reading the second verse as reciprocal, and the fourth as a mediated self-reference at a different resolution, are interpretations. A one-letter history here can represent a move on the prism or a role in a word. Equal counts do not identify the two meanings.
+
+[Independent enumeration](../checks/homogeneous.py) checks all ordered permutation pairs through size six. The reduction to permutations follows from finiteness and equal status. The program tests commuting bijections, a sufficient form of equal status. At size six it finds 240 ordered labeled instances. The enumeration also checks the five-step visits and six-step tours. [Additional examples](../checks/verify.py) exercise arithmetic, the witness readout, traversal and Loshi numerals.
+
+## Extending coverage
+
+Add a module under Proofs, import it in [Proofs.lean](Proofs.lean), name the public theorems in [Audit.lean](Audit.lean), and update the register with their assumptions. The build rejects warnings. The audit checks the axiom dependencies of theorem declarations in imported Proofs modules. It allows only Lean's propext, Classical.choice and Quot.sound. It also rejects local axioms and missing registered names. The count in the build log includes generated lemmas. Review theorem statements when assumptions change because a familiar name can acquire a weaker statement.
+
+The audit is a check on proof hygiene, not a security boundary. Human review remains essential for changes to the checker, workflow and the links between formal statements and scientific claims.
