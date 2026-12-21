@@ -309,7 +309,18 @@ run_cmd do
                 `Generator.Unfold.minReturn,
                 `Generator.Unfold.finiteCopy,
                 `Generator.Unfold.openCopy,
-                `Generator.Unfold.alternatives] do
+                `Generator.Unfold.alternatives,
+                `Generator.Spectrum.unbounded,
+                `Generator.Spectrum.grows,
+                `Generator.Spectrum.parameter,
+                `Generator.Spectrum.synchronous,
+                `Generator.Spectrum.internalThrough34,
+                `Generator.Spectrum.reduction,
+                `Generator.Spectrum.forceDepths,
+                `Generator.Spectrum.positive,
+                `Generator.Spectrum.electron,
+                `Generator.Spectrum.gap11,
+                `Generator.Spectrum.gap17] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

@@ -28,12 +28,12 @@ Each subdomain is portable: other subdomains import it via its module file.
 | **Spectrum** | [`spectrum/spectrum.md`](spectrum/spectrum.md) | Particle structure: meeting points, depth/coupling, mass equation |
 | **Forces** | [`forces/forces.md`](forces/forces.md) | Coupling structure: Lagrangian, gauge group, force couplings |
 
-The natural dependency chain:
+The module dependencies are as follows.
 
 - **Vacuum** uses [dynamics](../dynamics/dynamics.md) to distinguish production, registration and persistence.
 - **Spacetime** depends only on math+algebra. Provides the arena.
 - **Spectrum** depends on spacetime. Provides what inhabits the arena.
-- **Forces** depends on spacetime and spectrum. Provides how things interact.
+- The proposed **Forces** interpretation draws on spacetime and spectrum. For the numerical calculation the electromagnetic equation is solved first and supplies an input to the spectrum.
 
 Future subdomains (cosmology, thermodynamics, quantum mechanics articulated explicitly, etc.) can import any combination of these.
 
@@ -47,20 +47,21 @@ In addition to each subdomain's specific commitments, physics overall commits to
 
 This commitment makes physics a *test* lens rather than a *foundational* lens: it claims the framework articulates real reality, not just internal coherent structure.
 
-## Honest assessment
+## Numerical audit
 
-P0 makes the mappings answerable to observation. Each subdomain must still choose and justify its assignments. The following are inherited numerical comparisons with rounded reference values. The relative discrepancies are computed from the displayed numbers. They do not account for uncertainty, parameter selection, alternative fits or the energy scale and scheme of a coupling. Treat these as research targets pending a reproducible derivation and independent data check.
+The [force equations](forces/forces.md) supply their own positive $\alpha$. The [spectrum](spectrum/spectrum.md) uses that value and the existing muon assignment. No measured constants enter this calculation. The formulas predate this check, so reproducing them does not establish that their original selection was independent of data.
 
-| Quantity | Model value | Reference in earlier draft | Relative discrepancy |
-|---|---|---|---|
-| $1/\alpha$ | 137.0362 | 137.036 | $1.46 \times 10^{-4}\%$ |
-| $\sin^2\theta_W$ | 0.23120 | 0.23121 | $0.004\%$ |
-| $\alpha_s$ | 0.11793 | 0.1179 | $0.03\%$ |
-| $m_\mu/m_e$ | 206.7696 | 206.7683 | $6.29 \times 10^{-4}\%$ |
-| $m_\tau/m_e$ | 3477.28 | 3477.23 | $1.44 \times 10^{-3}\%$ |
-| $m_W/M_P$ | $7.0 \times 10^{-18}$ | $6.6 \times 10^{-18}$ | $6\%$ |
+| Quantity | Equation output | [CODATA 2022](https://physics.nist.gov/cuu/Constants/Table/allascii.txt) | Difference |
+|---|---:|---:|---:|
+| $1/\alpha$ | 137.036175688 | 137.035999177(21) | +1.29 ppm |
+| $m_\mu/m_e$ | 206.769582641 | 206.7682827(46) | +6.29 ppm |
+| $M_P/m_e$ | $2.38950649\times10^{22}$ | $2.389222(26)\times10^{22}$ | +119 ppm |
 
-For each future comparison, freeze the formula and fitted inputs, specify the observable and reference, and report results on withheld cases including misses. A [vacuum witness criterion](vacuum/construction/03-pair-production-and-the-third-body.md) likewise needs a case that could distinguish its predictions from ordinary kinematics.
+Parentheses give standard uncertainties in the final digits. The last reference divides the unreduced Planck mass by the electron mass, with uncertainty dominated by the Planck mass. All three discrepancies exceed the corresponding reference uncertainties. The model specifies no error budget.
+
+The discrete mass rule also excludes the reference tau ratio $3477.23(23)$ and the earlier draft value 3477.28. Neither can be obtained for any integer depth and signed integer coupling of magnitude at most 34. The earlier $m_W/M_P$ entry has no W mass equation in this module.
+
+The remaining formulas give $\alpha_s=0.1179324095$ and $\sin^2\theta_W=0.2312009639$. Comparison awaits a scale and convention for each observable. The [arithmetic checks](../../checks/verify.py) reproduce the outputs independently of this table. A test of predictive power still requires an independently fixed assignment rule and withheld observations.
 
 ## Status
 
@@ -68,8 +69,8 @@ Initial port in progress.
 
 - **Vacuum** — Topics 01–04 compare proposed witness roles with physical observables. Quantitative bootstrap open.
 - **Spacetime** — Phase I in progress. Topic 01 (the breathing torus) articulated. Topics 02–03 planned.
-- **Spectrum** — module file in place. Topics planned.
-- **Forces** — module file in place. Topics planned.
+- **Spectrum** — recurrence and mass constraints checked. Particle assignments remain open.
+- **Forces** — equations evaluated. Physical derivations remain open.
 
 ## What the physics-level bootstrap looks like
 

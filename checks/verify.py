@@ -1,5 +1,6 @@
-"""Finite checks for the generator's arithmetic, graph and numeral models."""
+"""Arithmetic, graph, numeral and physics checks for the generator."""
 from itertools import permutations, product
+import math
 import unittest
 
 
@@ -37,6 +38,57 @@ def histories(n, size=3, reverse=True, retrace=False):
 
 
 class Checks(unittest.TestCase):
+    def test_spectrum_bounds(self):
+        # Rational enclosures for Proofs/Spectrum.lean. No measured inputs.
+        from fractions import Fraction as F
+
+        scale = 10**8
+        l, h = F(161803398, scale), F(161803399, scale)
+        self.assertLess(l*l, l+1)
+        self.assertGreater(h*h, h+1)
+
+        # Machin's identity, with alternating partial sums bracketing atan.
+        def atan(q, n):
+            return sum(F((-1)**i, (2*i+1)*q**(2*i+1)) for i in range(n))
+
+        pi_lo = 16*atan(5, 8) - 4*atan(239, 3)
+        pi_hi = 16*atan(5, 9) - 4*atan(239, 2)
+        x_lo, x_hi = 1/(55*h+34), 1/(55*l+34)  # phi^(-10)
+        b_lo, b_hi = 1-(h+5)*x_hi**2, 1-(l+5)*x_lo**2
+        a, b = F(729734, scale), F(729735, scale)
+        self.assertGreater(b_lo, 0)
+        self.assertLess(5*pi_hi*a*a + b_hi*a - x_lo, 0)
+        self.assertGreater(5*pi_lo*b*b + b_lo*b - x_hi, 0)
+        self.assertGreater(a*(1+4*a), F(751034, scale))
+        self.assertLess(b*(1+4*b), F(751036, scale))
+
+        # Generate the excluded intervals by rounding inward between
+        # adjacent signed couplings. The Lean proof rules out all other d.
+        for d, c, gap in [(11, 4, (205169, 206769)), (17, -4, (3466852, 3492314))]:
+            def band(s):
+                den = [scale-s*v for v in (751034, 751036)]
+                f = recurrence(1, 1, d+1)
+                return [F(1000*(scale*f[d-1]+p*f[d]), t)
+                        for p, t in [(161803398, max(den)), (161803399, min(den))]]
+
+            self.assertEqual((math.ceil(band(c)[1]), math.floor(band(c+1)[0])), gap)
+
+    def test_physics_equations(self):
+        # Regression against the stated formulas, independent of reference data.
+        phi = (1+math.sqrt(5))/2
+        x = phi**-10
+        b = 1-(phi**2+4)*x*x
+        alpha = 2*x/(b+math.sqrt(b*b+20*math.pi*x))
+        strong = 1/(2*phi**3+alpha)
+        weak = phi/7+alpha**2
+        muon = phi**11/(1-5*alpha*(1+4*alpha))
+        planck = phi**(107+1/(4*math.pi))
+        self.assertAlmostEqual(1/strong, 28*(weak-alpha**2)+2+alpha, places=12)
+        for actual, expected in [(1/alpha, 137.036175688), (strong, 0.11793240949),
+                                 (weak, 0.23120096390), (muon, 206.769582641),
+                                 (planck, 2.38950649178e22)]:
+            self.assertTrue(math.isclose(actual, expected, rel_tol=5e-11))
+
     def test_recurrence(self):
         f = recurrence(1, 1, 50)
         self.assertEqual(recurrence(-1, 1, 50),

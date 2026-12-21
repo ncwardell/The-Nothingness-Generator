@@ -65,6 +65,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 | [Concrete prism](Proofs/Minimal.lean) | Prism.attainable, Prism.connected | An explicit six-position witness and reachability. |
 | [Histories](Proofs/Minimal.lean) | onlyRetrace, count | Actual two-step returns and the history count for every natural length at minimum size. |
 | [Seeing](Proofs/Seeing.lean) | Seeing.twoStep, mediated, openCount, allEdges, sameCounts | Given VV, VD, DV, the only two-edge DD path goes through V. Four endpoint pairs support five histories. Making DD primitive permits 2ⁿ strings. |
+| [Spectrum](Proofs/Spectrum.lean) | Spectrum.reduction, forceDepths, synchronous, unbounded, internalThrough34, electron, gap11, gap17 | [Metallic recurrences and discrete mass constraints](../10-experiments/physics/spectrum/spectrum.md) with integer inputs and independently checked bounds on φ and β. |
 | [Balance](Proofs/Balance.lean) | Balance.cut, fixedTotal, relative, distinguishes, alternating, inverse, unit | Integer balance and sign, reversibility and the quadratic sign flip for all integer k. The extra equality k − 1 = 0 selects k = 1. |
 | [Witness](Proofs/Witness.lean) | Witness.uniqueDelay, recover, invariant, generate | A unique universally safe fixed lag under no PP, and the converse with initialized feedback. |
 | [Timeline](Proofs/Timeline.lean) | Timeline.forcedController, extraPhase, equivalence, dual, samePast | [Assumptions and counterexamples](../10-experiments/dynamics/construction/04-the-internal-witness.md) for integer-indexed paths. |

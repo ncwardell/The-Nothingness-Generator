@@ -20,10 +20,10 @@ This file is the **module overview**. The atomic step-by-step articulation lives
 | | Commitment | Forces |
 |---|---|---|
 | **ST1** | The totality has 2D toroidal topology: $T^2 = S^1_{\text{depth}} \times S^1_{\text{time}}$ | Two distinct circular dimensions; closure; $\chi = 0$ as topological Conservation. |
-| **ST2** | Breathing dynamics: the two strands ($\phi$, $\psi$) oscillate in antiphase on the torus | Spin and the spinor double cover; reciprocal expansion/contraction. |
+| **ST2** | Breathing dynamics: the two strands ($\phi$, $\psi$) oscillate in antiphase on the torus | Reciprocal expansion and contraction in the specified scale model. |
 | **ST3** | The two circles carry distinct physical roles: $S^1_{\text{depth}}$ is spatial, $S^1_{\text{time}}$ is temporal | Particles inhabit specific (depth, time) coordinates; spectrum and dynamics live in different circles. |
 
-These three commitments are minimal for a self-grounding spacetime articulation. Each cascades through the four standing properties.
+Minimality of these commitments remains open.
 
 ## What spacetime produces
 
@@ -42,11 +42,9 @@ These three commitments are minimal for a self-grounding spacetime articulation.
 - The "breathing" interpretation — antiphase oscillation between two strands. Other dynamics on a torus are conceivable.
 - Distinct roles for the two circles (depth vs. time). The torus's two circles are *a priori* equivalent; assigning them distinct physical roles is a chosen move.
 
-**Forced (given the choices):**
+## Consequences of the scale equations
 
-- Spin's $4\pi$ periodicity from breath cycles + Hopf fibration.
-- The structural relation $pf = 1$ (with $p = 1/\phi$, $f = \phi$) constraining the breathing.
-- The double-strand structure (forced by polarity at the dynamic level + the algebra's $\phi$/$\psi$ pair).
+The [explicit scale functions](construction/01-the-breathing-torus.md#breathing-dynamics) obey $pf=1$ and repeat after $2\pi$. Zero amplitude also obeys the product law. A $4\pi$ return would require an additional state and transformation law.
 
 ## Importing this module
 
@@ -54,7 +52,6 @@ A subdomain that builds on spacetime references this file. Spacetime provides:
 
 - The topological arena ($T^2$).
 - The breathing dynamics.
-- The spin structure.
 - The depth/time coordinate system.
 
 The [spectrum](../spectrum/) subdomain imports this to articulate particles as inhabitants of $(d, t)$ coordinates. The [forces](../forces/) subdomain imports this to articulate force couplings as projections of breathing-torus structure.

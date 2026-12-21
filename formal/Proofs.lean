@@ -24,3 +24,4 @@ import Proofs.OutputPair
 import Proofs.Seam
 import Proofs.Unfold
 import Proofs.UnfoldControls
+import Proofs.Spectrum

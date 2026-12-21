@@ -4,12 +4,6 @@
 
 ---
 
-## What this module is
-
-Forces is the third subdomain of [physics](../physics.md). It articulates *how things interact* — the four fundamental forces and their coupling constants. This subdomain imports [spacetime](../spacetime/) and [spectrum](../spectrum/) and produces the force-coupling formulas.
-
-This file is the **module overview**. The atomic step-by-step articulation will live in `construction/` (not yet written).
-
 ## Dependencies
 
 - [Spacetime](../spacetime/spacetime.md) — the breathing-torus arena.
@@ -18,17 +12,15 @@ This file is the **module overview**. The atomic step-by-step articulation will 
 
 ## Commitments
 
-| | Commitment | Forces |
+| | Hypothesis | Proposed interpretation |
 |---|---|---|
 | **F1** | The Lagrangian is the algebraic articulation of breathing-torus dynamics | Force couplings emerge from projections. |
 | **F2** | Each force lives at a specific depth determined by which structural feature it engages | Strong at depth 3 (the witnessing triangle), EM at depth 10 (algebraic completion), gravity spans all depths. |
-| **F3** | The gauge group $SU(3) \times SU(2) \times U(1)$ emerges from triangle + double-strand + Hopf-fiber structure | The Standard Model gauge group as forced. |
+| **F3** | The gauge group $SU(3) \times SU(2) \times U(1)$ emerges from triangle + double-strand + Hopf-fiber structure | Target gauge group. |
 
-Each commitment cascades through the four standing properties.
+## Proposed equations
 
-## What forces will produce
-
-| Topic | Generates |
+| Topic | Expression |
 |---|---|
 | **01. The Lagrangian** *(planned)* | $L = p\dot{f} - H$ with the breathing-torus Hamiltonian |
 | **02. Gauge structure** *(planned)* | $SU(3) \times SU(2) \times U(1)$ from torus structure |
@@ -38,22 +30,18 @@ Each commitment cascades through the four standing properties.
 | **06. Gravitational hierarchy** *(planned)* | $M_P / m_e = \phi^{107 + 1/(4\pi)}$ |
 | **07. The bootstrap for forces** *(planned)* | Verification that forces articulate the framework's seed |
 
-## Forced vs. chosen
+## Algebraic constraints
 
-**Chosen:**
+The existing coefficients and depths are hypotheses. Given the [Fibonacci update](../../mathematics/algebra/construction/01-the-self-reference-equation.md), $\phi^3=2\phi+1$ and $\phi^{10}=55\phi+34$. Write $x=1/(55\phi+34)$ and $b=1-(\phi+5)x^2$. The electromagnetic equation has one positive root,
 
-- F1, F2, F3 above.
-- Specific depth assignments for each force (3 for strong, 10 for EM, etc.). These are hypotheses based on structural features (which Fibonacci-position the force lives at).
+$$\alpha=\frac{2x}{b+\sqrt{b^2+20\pi x}}.$$
 
-**Forced (given the choices):**
+Uniqueness follows from the opposite signs of the two roots. It holds for any positive coefficient replacing $5\pi$. For example, $6\pi$ preserves the depth and the same positive-root criterion but gives $1/\alpha\approx139.550935$. A derivation of the coefficient requires a further physical constraint.
 
-- The numerical values of force couplings follow from the depth assignments + algebraic structure.
-- Numerical agreements with measured force couplings at $10^{-4}$ to $10^{-2}$ levels of precision are the predicted outcome.
+The proposed strong and weak equations together imply
 
-## What this experiment tests
+$$\frac{1}{\alpha_s}=28(\sin^2\theta_W-\alpha^2)+2+\alpha.$$
 
-Forces is where the framework's strong hypothesis gets its sharpest test. Numerical agreements with measured force couplings — produced under the framework's discipline (explicit commitments, independent assignments, rigorous standing-property checks) — constitute meaningful empirical evidence. The discipline of the articulation determines whether the agreements count as positive evidence or as post-hoc fits.
+This eliminates $\phi$ using $\phi^3=2\phi+1$. It checks the mutual consistency of the formulas. A physical comparison requires definitions of the couplings, including scale, scheme and the meaning of the weak angle.
 
-## Status
-
-Planned. The construction chain articulating the force couplings under the framework's discipline is pending.
+The hierarchy expression supplies $M_P/m_e$ only. A prediction for $m_W/M_P$ also needs a W mass rule. No derivation of the exponent $107+1/(4\pi)$ or of the gauge group from the stated dynamics is provided here. See the [numerical audit](../physics.md#numerical-audit).
