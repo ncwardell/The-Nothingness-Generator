@@ -49,6 +49,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 | [Paired witness](Proofs/Separation.lean) | Separation.minimum, minimumFromOne, counts, propagate, prism, Examples | [One readable pair](paired-witness.md) plus two spacing rules forces opposite triangles at minimum size. |
 | [Commitments](Proofs/Commitments.lean) | Core.sixWithoutFork, forkIff, twoFlips, alternating, threeUnequal | Separates the lower bound from the choice of moves. |
 | [Persistence](Proofs/Persistence.lean) | Persistence.minimumTwo, pair, minimumFour, Square.sustained, Square.sameCounts | Sharp bounds on sites under two different readout requirements. |
+| [Loshi](Proofs/Loshi.lean) | Loshi.localTest, equivalence, replyLaw, inverse, grammarControl | [Reciprocal seeing](loshi.md) as a proposed interpretation of Genesis II. |
 | [Reference](Proofs/Reference.lean) | Reference.anchorIff, visibilityIff, derive, forcePrism, realized, parallelFails, drainRetention, recheckFails | [Repeatable reference](repeatable-reference.md) gives both spacing rules when an unordered pair can also distinguish poles. |
 | [Visibility](Proofs/Visibility.lean) | Visibility.factor, blindTest, noMerge, invisibleIff, Controls | [Retention and visible differences](self-reference.md) under pair-only observation. |
 | [Local counts](Proofs/LocalCount.lean) | LocalCount.oneIff, exactly, oneOrigin, threeCycle | Necessary and sufficient two-step test for Fibonacci counts on arbitrary sets. |

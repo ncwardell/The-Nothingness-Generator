@@ -10,3 +10,4 @@ import Proofs.Persistence
 import Proofs.Separation
 import Proofs.Visibility
 import Proofs.Reference
+import Proofs.Loshi

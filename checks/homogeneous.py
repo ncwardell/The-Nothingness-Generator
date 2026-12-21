@@ -150,7 +150,7 @@ class Checks(unittest.TestCase):
         for n in (2, 4, 6):
             sites = range(n)
             p = matching(n)
-            surveyed = passed = 0
+            surveyed = passed = reciprocal = 0
             for r in itertools.product(sites, repeat=n):
                 reached = [orbit(r, w) for w in sites]
 
@@ -166,11 +166,18 @@ class Checks(unittest.TestCase):
                 surveyed += 1
                 test = invariant_pair_test(r, p)
                 self.assertEqual(test, any(r[p[x]] not in (r[x], p[r[x]]) for x in sites))
+                if all(r[r[x]] in (x, p[x]) or r[p[r[x]]] in (x, p[x]) for x in sites):
+                    progress = any(r[r[x]] != x for x in sites)
+                    self.assertEqual(test, progress)
+                    if progress:
+                        reciprocal += 1
+                        self.assertTrue(all(r[p[r[x]]] == p[x] for x in sites))
                 if test:
                     passed += 1
                     self.assertTrue(all(r[x] not in (x, p[x]) and
                                         r[r[x]] not in (x, p[x]) for x in sites))
             print(f'{n} sites: {surveyed} repeatable surveys, {passed} also pass pair test')
+            self.assertEqual(reciprocal, 8 if n == 6 else 0)
             self.assertEqual((surveyed, passed), {2:(1,0), 4:(2,0), 6:(16,8)}[n])
 
     def test_repeat_original_pair(self):

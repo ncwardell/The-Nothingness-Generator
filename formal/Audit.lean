@@ -113,7 +113,18 @@ run_cmd do
                 `Generator.Reference.parallelFails,
                 `Generator.Reference.pauseFails,
                 `Generator.Reference.drainRetention,
-                `Generator.Reference.recheckFails] do
+                `Generator.Reference.recheckFails,
+                `Generator.Loshi.localOpening,
+                `Generator.Loshi.localTest,
+                `Generator.Loshi.oneExchange,
+                `Generator.Loshi.equivalence,
+                `Generator.Loshi.replyLaw,
+                `Generator.Loshi.inverse,
+                `Generator.Loshi.allOpen,
+                `Generator.Loshi.examplePrism,
+                `Generator.Loshi.echoControl,
+                `Generator.Loshi.grammarControl,
+                `Generator.Loshi.squareControl] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

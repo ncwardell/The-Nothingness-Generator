@@ -84,6 +84,8 @@ L1–L4 specify this reconstruction. L5 extends the grammar for the Genesis text
 
 ## Forced vs. chosen, in the lens of itself
 
+[Does the reply identify a pole?](../../formal/loshi.md) tests Genesis II at the level of pairs. The result depends on the meaning of the reply and cannot be inferred from the word counts.
+
 [A formal comparison](../../formal/Proofs/Seeing.lean) tests two readings of the first verses. Under the reciprocal reading of verse II, verse IV can describe a return through Vahk or supply a new primitive edge. These choices have different counts. See the [claim register](../../formal/README.md).
 
 The vocabulary, script, meanings, use of the mathematical template and creation sentence are design choices. L3 supplies a unique positive numeral once the required positions have names. L5 distinguishes ordered word groups in the [Genesis text](construction/13-the-genesis-text.md). Pronouncing a compound or deriving a verse from its meaning is a separate linguistic act.
