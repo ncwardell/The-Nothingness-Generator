@@ -52,6 +52,8 @@ Importantly, Syn has no conjugate in the same sense the others do. Syn IS the cy
 
 [Syn and the reach of recognition](../../../formal/syn.md) compares two readings of agreement. Both modes can identify the same participant forever on an open line. Agreement on every accessible pair is equivalent to a return under the specified dynamics. The distinction is independent of the numeral 21.
 
+[Syn and closure](16-syn-and-closure.md) tests a stronger proposal. At the endpoint of each two-act record, both earlier participants must be distinct at pair resolution and available as the two structural destinations. This forces a three-step return on sets of any size. The proposal remains open to challenge.
+
 ## Comparison
 
 Words for "completion," "peace," "wholeness" exist in many traditions: *shanti* (Sanskrit), *salaam* / *shalom* (Semitic), *nirvāṇa* (Buddhist). Loshi's Syn captures the structural specifics: it is *cycle-completion as recognition that the cycle was always already complete*.

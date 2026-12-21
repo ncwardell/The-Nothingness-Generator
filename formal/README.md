@@ -54,6 +54,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 | [Shiloshi](Proofs/Shiloshi.lean) | Shiloshi.returnIff, inherited, recoverPast, echoPeriod, control | [Nested recognition](shiloshi.md) preserves all return times when the roles are kept. |
 | [Perspective](Proofs/Perspective.lean) | Perspective.pairRecognition, indistinguishable, noRecovery, orient | [Pair versus pole](../10-experiments/language/construction/15-shiloshi-and-renewal.md) when the two directions are unmarked. |
 | [Syn](Proofs/Syn.lean) | Syn.agreement, localCounterexample, meetingTime, oneCheck, completeIff | [Syn and closure](syn.md) compares local recognition with complete access to paired sites. |
+| [Local Syn](Proofs/SynLocal.lean) | SynLocal.middleAlways, finishIff, siteReturn, reversal, endpointIff, sixExactly, Controls | [Endpoint agreement](../10-experiments/language/construction/16-syn-and-closure.md) forces one six-site prism per component on arbitrary paired sets. |
 | [Syn questions](Proofs/SynQuestions.lean) | SynQuestions.lineUnary, strictGap, twoIff, binaryIff | [One candidate versus two](syn-questions.md) with an unordered reference. |
 | [Shared participant](Proofs/Shared.lean) | Shared.noDecoder, exactly, finiteIff, pairedTest, recallIff, sixTest, Controls | [Hiding the roles](shiloshi.md) tests renewal, transients and the infinite-line counterexample. |
 | [Loshi](Proofs/Loshi.lean) | Loshi.localTest, equivalence, replyLaw, inverse, grammarControl | [Reciprocal seeing](loshi.md) as a proposed interpretation of Genesis II. |

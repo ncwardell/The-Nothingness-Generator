@@ -210,6 +210,50 @@ class Checks(unittest.TestCase):
             self.assertEqual(len(set(outer) & {-1, 1}), 2)
             self.assertEqual(len(set(inner) & {-1, 1}), 1)
 
+    def test_syn_endpoint(self):
+        # No advance is discarded for merging, missing replies, or short
+        # cycles. Distinctness is tested separately from equality of sets.
+        for n in (2, 4, 6):
+            p = matching(n)
+            k = n // 2
+            sites = range(n)
+            strong = weak = 0
+            for r in itertools.product(sites, repeat=n):
+                def neighbors(u):
+                    return {r[u] % k, r[p[u]] % k}
+
+                if not all(neighbors(r[r[x]]) == {x % k, r[x] % k} for x in sites):
+                    continue
+                weak += 1
+                if not all(x % k != r[x] % k for x in sites):
+                    continue
+                strong += 1
+                for x in sites:
+                    a, b, c = x, r[x], r[r[x]]
+                    self.assertEqual(r[c], a)
+                    self.assertEqual(r[p[a]], p[c])
+                    self.assertEqual(len({a, b, c, p[a], p[b], p[c]}), 6)
+                    self.assertEqual(neighbors(a), {b % k, c % k})
+                    self.assertEqual(neighbors(b), {a % k, c % k})
+            print(f'{n} sites: matching sets {weak}, distinct endpoint reports {strong}')
+            self.assertEqual((weak, strong), {2:(4,0), 4:(24,0), 6:(168,8)}[n])
+
+    def test_syn_viewpoint(self):
+        # Longer closed rings and the two open rays agree at the middle.
+        for size in range(3, 60):
+            for x in range(size):
+                a, b, c = x, (x + 1) % size, (x + 2) % size
+
+                def neighbors(i):
+                    return {(i - 1) % size, (i + 1) % size}
+
+                self.assertEqual(neighbors(b), {a, c})
+                self.assertEqual(neighbors(c) == {a, b}, size == 3)
+                self.assertEqual(neighbors(a) == {b, c}, size == 3)
+        for x in range(-10, 11):
+            self.assertEqual({x, x + 2}, {(x + 1) - 1, (x + 1) + 1})
+            self.assertNotEqual({x, x + 1}, {(x + 2) - 1, (x + 2) + 1})
+
     def test_syn_meeting_time(self):
         # Include even cycles, where the references may meet halfway around.
         for k in range(3, 21):

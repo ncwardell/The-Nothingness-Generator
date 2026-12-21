@@ -2,6 +2,8 @@
 
 [Syn](../10-experiments/language/construction/09-syn.md) brings inner and structural seeing together. Can their agreement explain a return without putting a return in the premises? The answer depends on the question the two observers must agree about.
 
+A separate [endpoint test](../10-experiments/language/construction/16-syn-and-closure.md) replaces the assumptions below with one proposed local rule on paired sites. It forces period three, a stronger conclusion than return alone.
+
 ## What is assumed
 
 Use a set of sites, a total deterministic advance R and a matching P with distinct mates. Write [x] for the unordered pair containing x. [Syn.Model](Proofs/Syn.lean) requires the following everywhere.

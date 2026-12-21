@@ -213,7 +213,29 @@ run_cmd do
                 `Generator.SynQuestions.bothModes,
                 `Generator.SynQuestions.lineFix,
                 `Generator.SynQuestions.lineUnary,
-                `Generator.SynQuestions.strictGap] do
+                `Generator.SynQuestions.strictGap,
+                `Generator.SynLocal.middleAlways,
+                `Generator.SynLocal.startIff,
+                `Generator.SynLocal.finishIff,
+                `Generator.SynLocal.thirdAddress,
+                `Generator.SynLocal.third,
+                `Generator.SynLocal.reversal,
+                `Generator.SynLocal.recoverModel,
+                `Generator.SynLocal.characterization,
+                `Generator.SynLocal.component,
+                `Generator.SynLocal.noLoop,
+                `Generator.SynLocal.addressReturn,
+                `Generator.SynLocal.restore,
+                `Generator.SynLocal.siteReturn,
+                `Generator.SynLocal.allFromEnd,
+                `Generator.SynLocal.endpointIff,
+                `Generator.SynLocal.sixExactly,
+                `Generator.SynLocal.Controls.middleLine,
+                `Generator.SynLocal.Controls.realized,
+                `Generator.SynLocal.Controls.square,
+                `Generator.SynLocal.Controls.oneOff,
+                `Generator.SynLocal.Controls.weakSets,
+                `Generator.SynLocal.Controls.infiniteCopies] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

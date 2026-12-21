@@ -20,6 +20,8 @@ There is also a [route through a single readable pair](formal/paired-witness.md)
 
 [Does seeing oneself seeing require a longer cycle?](formal/shiloshi.md) Ordered acts can nest indefinitely in a two-step system. With role labels removed, identifying the participant common to two acts gives a test for longer cycles under explicit conditions.
 
+[Syn and closure](10-experiments/language/construction/16-syn-and-closure.md) compares three meanings of agreement. In one proposed reading, a pair at the end of two acts must be able to address the two distinct earlier pairs. Applying this rule everywhere forces a six-site prism in each connected component, even in an infinite system.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.

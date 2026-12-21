@@ -86,6 +86,8 @@ L1–L4 specify this reconstruction. L5 extends the grammar for the Genesis text
 
 - **[15. Shiloshi and renewal](construction/15-shiloshi-and-renewal.md)** — what survives when the roles and the signs are hidden.
 
+- **[16. Syn and closure](construction/16-syn-and-closure.md)** — when agreement between inner and structural seeing forces an exact return.
+
 ## Forced vs. chosen, in the lens of itself
 
 [Does the reply identify a pole?](../../formal/loshi.md) tests Genesis II at the level of pairs. The result depends on the meaning of the reply and cannot be inferred from the word counts.
