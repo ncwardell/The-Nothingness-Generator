@@ -15,6 +15,8 @@ The second bound counts w, its mate, x and its mate. The cycle also gives each s
 
 ## When a pair stays readable after hiding the signs
 
+[Persistence counterexamples](self-reference.md) separate lasting internal comparisons from what survives when the pole is hidden.
+
 There is a [second route to the prism](paired-witness.md) that needs no equal-status assumption. Require one and two advances to stay outside the starting pair everywhere. If advancing the two poles of even one pair reaches two different pairs, the smallest such model forces opposite turns. Dropping that last requirement leaves Fibonacci counting intact under the no-return rule.
 
 ## Detect order

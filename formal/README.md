@@ -49,6 +49,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 | [Paired witness](Proofs/Separation.lean) | Separation.minimum, minimumFromOne, counts, propagate, prism, Examples | [One readable pair](paired-witness.md) plus two spacing rules forces opposite triangles at minimum size. |
 | [Commitments](Proofs/Commitments.lean) | Core.sixWithoutFork, forkIff, twoFlips, alternating, threeUnequal | Separates the lower bound from the choice of moves. |
 | [Persistence](Proofs/Persistence.lean) | Persistence.minimumTwo, pair, minimumFour, Square.sustained, Square.sameCounts | Sharp bounds on sites under two different readout requirements. |
+| [Visibility](Proofs/Visibility.lean) | Visibility.factor, blindTest, noMerge, invisibleIff, Controls | [Retention and visible differences](self-reference.md) under pair-only observation. |
 | [Local counts](Proofs/LocalCount.lean) | LocalCount.oneIff, exactly, oneOrigin, threeCycle | Necessary and sufficient two-step test for Fibonacci counts on arbitrary sets. |
 | [Minimal](Proofs/Minimal.lean) | Generator.lowerBound, Model.distinct, Model.exhaustive, Model.rotate, Model.exchange, Model.prism | Arbitrary finite systems as defined above. Model names one move using orient. |
 | [Concrete prism](Proofs/Minimal.lean) | Prism.attainable, Prism.connected | An explicit six-position witness and reachability. |

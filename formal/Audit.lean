@@ -87,7 +87,15 @@ run_cmd do
                 `Generator.Separation.Examples.dropSingle,
                 `Generator.Separation.Examples.dropDouble,
                 `Generator.Separation.Examples.dropOpening,
-                `Generator.Separation.Examples.larger] do
+                `Generator.Separation.Examples.larger,
+                `Generator.Visibility.factor,
+                `Generator.Visibility.blindTest,
+                `Generator.Visibility.noMerge,
+                `Generator.Visibility.invisibleIff,
+                `Generator.Visibility.compareClass,
+                `Generator.Visibility.Controls.parallelControl,
+                `Generator.Visibility.Controls.singleFails,
+                `Generator.Visibility.Controls.doubleFails] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

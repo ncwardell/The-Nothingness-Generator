@@ -58,6 +58,21 @@ def words(n):
             if 'DD' not in (s := ''.join(w))}
 
 
+def polar_paths(r, p):
+    """All distinct joint states seen from a pair before its orbit repeats."""
+    for x in range(len(r)):
+        seen = set()
+        a, b = x, p[x]
+        while (a, b) not in seen:
+            seen.add((a, b))
+            a, b = r[a], r[b]
+        yield seen
+
+
+def matching(n):
+    return tuple((x + n // 2) % n for x in range(n))
+
+
 class Checks(unittest.TestCase):
     def test_minimum(self):
         for n in range(1, 7):
@@ -110,6 +125,29 @@ class Checks(unittest.TestCase):
                     self.assertEqual(p[r[p[x]]], r[r[x]])
             self.assertEqual((spaced, opened), (136, 8) if n == 6 else (0, 0))
             print(f'{n} sites, fixed matching: {spaced} spaced, {opened} split')
+
+    def test_visibility(self):
+        for n in (2, 4, 6):
+            p = matching(n)
+            for r in itertools.product(range(n), repeat=n):
+                pairs = set().union(*polar_paths(r, p))
+                delayed = any(b not in (a, p[a]) for a, b in pairs)
+                opens = any(r[p[x]] not in (r[x], p[r[x]]) for x in range(n))
+                self.assertEqual(delayed, opens)
+                if all(a != b for a, b in pairs):
+                    self.assertEqual(not delayed, compose(p, r) == compose(r, p))
+
+    def test_retention_controls(self):
+        for r, single, double, visible in [
+                ((1, 0, 2, 3), False, False, True),
+                ((1, 0, 3, 2, 6, 7, 5, 4), True, False, True),
+                ((1, 2, 0, 4, 5, 3), True, True, False)]:
+            p = matching(len(r))
+            side = lambda z: z < len(r) // 2
+            self.assertTrue(all(side(x) == side(r[x]) != side(p[x]) for x in p))
+            self.assertEqual(single, all(r[x] not in (x, p[x]) for x in p))
+            self.assertEqual(double, all(r[r[x]] not in (x, p[x]) for x in p))
+            self.assertEqual(visible, any(r[p[x]] not in (r[x], p[r[x]]) for x in p))
 
     def test_arbitrary_maps(self):
         # No assumptions of symmetry, distinct moves, or invertibility.
