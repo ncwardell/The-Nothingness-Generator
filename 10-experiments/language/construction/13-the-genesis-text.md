@@ -110,6 +110,8 @@ inner-seeing sees structural-seeing, distinction life
 
 [Lo in context](14-lo-in-context.md) tests verse III on the prism. The identity of a pole can be fixed by a particular encounter with a different pair. A pair alone lacks that information.
 
+[Shiloshi and renewal](15-shiloshi-and-renewal.md) tests verse VI. Repeating the same act in both roles preserves a two-step echo. Identifying the shared participant of successive acts without role labels requires more.
+
 ## Open
 
 - **Verse 3 (Lo) is the weakest.** Lo is "the singular pole insisted upon" — closer to a halt in seeing than to a seeing. It may want a different verb; this ties to whether *lo shi* ("self sees") is a passive "watching" distinct from active *shi*.

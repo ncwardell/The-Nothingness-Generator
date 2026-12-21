@@ -160,6 +160,8 @@ run_cmd do
                 `Generator.Shiloshi.recoverPast,
                 `Generator.Shiloshi.echoPeriod,
                 `Generator.Shiloshi.control,
+                `Generator.Shiloshi.inwardSource,
+                `Generator.Shiloshi.inwardReturn,
                 `Generator.Shared.noRoles,
                 `Generator.Shared.exactly,
                 `Generator.Shared.noDecoder,
@@ -178,7 +180,16 @@ run_cmd do
                 `Generator.Shared.recallIff,
                 `Generator.Shared.echoMemory,
                 `Generator.Shared.Controls.transient,
-                `Generator.Shared.Controls.infiniteLine] do
+                `Generator.Shared.Controls.infiniteLine,
+                `Generator.Perspective.mates,
+                `Generator.Perspective.onPath,
+                `Generator.Perspective.pairRecognition,
+                `Generator.Perspective.rays,
+                `Generator.Perspective.indistinguishable,
+                `Generator.Perspective.noRecovery,
+                `Generator.Perspective.inverse,
+                `Generator.Perspective.orient,
+                `Generator.Perspective.natural] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

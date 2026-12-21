@@ -15,3 +15,4 @@ import Proofs.Renewal
 import Proofs.Lo
 import Proofs.Shiloshi
 import Proofs.Shared
+import Proofs.Perspective

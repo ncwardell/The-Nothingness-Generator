@@ -2,6 +2,8 @@
 
 [Shiloshi](../10-experiments/language/construction/08-shiloshi.md) puts Shi in two roles. There is the act that recognizes and the seeing that is recognized. How much can those two roles alone force? We use the same deterministic advance R and paired sites as in [renewal](renewal.md). A return means returning to the same site after leaving it. Renewal also excludes a fixed point or an immediate two-step return.
 
+For the literal *Loshi shi Loshi* reading, start with an act h and repeat the transformation h ↦ (h,h). Both slots refer to the very same act. [Shiloshi.inwardReturn](Proofs/Shiloshi.lean) proves that, at each fixed nesting depth, the original activity retains exactly its return times.
+
 ## First experiment — keep the roles
 
 Represent the observation at depth zero by a site. At every higher level take two consecutive observations as the ordered arguments of a new act.
@@ -64,3 +66,7 @@ See transient, echoMemory and infiniteLine in [Shared.lean](Proofs/Shared.lean).
 With three matched pairs, self-recognition at each site and the [proposed reply rule](loshi.md) on the observed orbit, a successful comparison **one step after the initial one** already forces the entire prism. The initial comparison must have worked too. In this special case the fourth site must be the first, since all three pairs are occupied and no site can reach its own mate. Reciprocity determines the opposite cycle. See sixTest.
 
 The [independent search](../checks/homogeneous.py) fixed the matching and the starting label 0 and examined all 46,656 total updates. Of those, 2,507 pass self-recognition and the reply rule along that starting path, 104 also pass the initial comparison, and 8 pass the second comparison. Those eight are equivalent under relabeling. These counts use a specified start. The earlier renewal search allowed any successful starting site.
+
+## When only the pairs remain visible
+
+[Shiloshi and renewal](../10-experiments/language/construction/15-shiloshi-and-renewal.md) connects the test to Lo. On a path that never reaches a site's mate, keeping only pair addresses preserves the success or failure of each comparison. It need not tell the observer which pole participated. On the prism, even the full two-sided sequence of pair addresses loses that information when direction is hidden.

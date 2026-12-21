@@ -94,4 +94,26 @@ theorem control :
   ⟨echoControl.1,echoControl.2.1,excludes (fromAnchor echoControl.1),recoverPast,
     fun ⟨x,h⟩ => h.2 (twice x)⟩
 
+/-- Literal self-application as in "Loshi shi Loshi". The very same act
+occupies both roles. No comparison of distinct times is assumed. -/
+def inward : Nat → Record X → Record X
+  | 0, h => h
+  | n+1, h => .act (inward n h) (inward n h)
+
+theorem inwardSource (n : Nat) (h : Record X) :
+    source (inward n h) = source h := by
+  induction n with
+  | zero => rfl
+  | succ n ih => exact ih
+
+theorem inwardReturn (n k : Nat) (x : X) :
+    inward n (view r 1 (run r k x)) = inward n (view r 1 x) ↔ run r k x = x := by
+  constructor
+  · intro e
+    have t := congrArg source e
+    rw [inwardSource,inwardSource] at t
+    exact t
+  · intro e
+    rw [e]
+
 end Generator.Shiloshi

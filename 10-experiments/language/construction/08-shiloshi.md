@@ -57,6 +57,8 @@ In linguistics, "I am" is a near-universal first-person construction. Loshi's Sh
 
 [Seeing an act of seeing](../../../formal/shiloshi.md) models the two roles as an ordered comparison. Even arbitrarily deep nesting permits a two-step cycle. This tests a proposed reading of the compound.
 
+[Shiloshi and renewal](15-shiloshi-and-renewal.md) compares the literal self-application with recognition by shared participation. The second reading can identify a pair while its active pole remains ambiguous.
+
 ## Transferability
 
 **Engages:** Self-Reference at a higher order (recognition of self-reference) + Polarity (inner/outer).

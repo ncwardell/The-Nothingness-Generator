@@ -84,6 +84,8 @@ L1–L4 specify this reconstruction. L5 extends the grammar for the Genesis text
 
 - **[14. Lo in context](construction/14-lo-in-context.md)** — a proposed reading of verse III, with a proof of what an unordered pair can distinguish in the prism.
 
+- **[15. Shiloshi and renewal](construction/15-shiloshi-and-renewal.md)** — what survives when the roles and the signs are hidden.
+
 ## Forced vs. chosen, in the lens of itself
 
 [Does the reply identify a pole?](../../formal/loshi.md) tests Genesis II at the level of pairs. The result depends on the meaning of the reply and cannot be inferred from the word counts.

@@ -218,6 +218,28 @@ class Checks(unittest.TestCase):
             if n == 6:
                 self.assertEqual(counts_by_stage[2], 8)
 
+    def test_perspective(self):
+        r = (1, 2, 0, 5, 3, 4)
+        inverse = tuple(r.index(z) for z in range(6))
+        p = matching(6)
+
+        def arm(step, x):
+            # All paths here have period three.
+            return (x % 3, step[x] % 3, step[step[x]] % 3)
+
+        def choose(current, destination):
+            return current if r[current] % 3 == destination % 3 else p[current]
+
+        for x in range(6):
+            self.assertEqual(inverse[x], p[r[p[x]]])
+            self.assertEqual({arm(r, x), arm(inverse, x)},
+                             {arm(r, p[x]), arm(inverse, p[x])})
+            for u in (x, p[x]):
+                for f in (r[x], p[r[x]]):
+                    self.assertEqual(choose(u, f), x)
+                for b in (inverse[x], p[inverse[x]]):
+                    self.assertEqual(choose(u, b), p[x])
+
     def test_renewal(self):
         # No coverage, connectivity, or permutation filter. Answers are
         # required only on a single returning orbit.
