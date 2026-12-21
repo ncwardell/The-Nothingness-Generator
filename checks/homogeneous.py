@@ -167,6 +167,45 @@ class Checks(unittest.TestCase):
                 self.assertNotEqual(v, observe(path[1:n + 2]))
                 self.assertEqual(v, observe(path[2:n + 3]))
 
+    def test_syn(self):
+        # Fix a matching, permit all total advances, and check the three
+        # imported observation constraints before testing any conclusion.
+        for n in (2, 4, 6):
+            sites = range(n)
+            p = matching(n)
+            passed = 0
+            for r in itertools.product(sites, repeat=n):
+                if not all(len({x, r[x], r[r[x]]}) == 3 for x in sites):
+                    continue
+                if not all(r[r[x]] in (x, p[x]) or r[p[r[x]]] in (x, p[x])
+                           for x in sites):
+                    continue
+                if any(p[x] in orbit(r, x) for x in sites):
+                    continue
+                passed += 1
+                for x in sites:
+                    outer = {x}
+                    todo = [x]
+                    while todo:
+                        a = todo.pop()
+                        for y in (r[a], p[a]):
+                            if y not in outer:
+                                outer.add(y)
+                                todo.append(y)
+                    inner = orbit(r, x)
+                    inner |= {p[y] for y in inner}
+                    self.assertEqual(inner == outer, x in orbit(r, r[x]))
+                    self.assertEqual(r[p[x]] in inner, inner == outer)
+            self.assertEqual(passed, 8 if n == 6 else 0)
+
+    def test_syn_meeting_time(self):
+        # Include even cycles, where the references may meet halfway around.
+        for k in range(3, 21):
+            for i, j in itertools.product(range(k + 1), repeat=2):
+                self.assertEqual(i % k == (-j) % k, (i + j) % k == 0)
+            first = next(i for i in range(1, k + 1) if i % k == (-i) % k)
+            self.assertEqual(first, k if k % 2 else k // 2)
+
     def test_shiloshi(self):
         # Each act retains only its two participants. The readout also
         # works when its arguments are presented in the opposite order.

@@ -16,3 +16,4 @@ import Proofs.Lo
 import Proofs.Shiloshi
 import Proofs.Shared
 import Proofs.Perspective
+import Proofs.Syn

@@ -189,7 +189,20 @@ run_cmd do
                 `Generator.Perspective.noRecovery,
                 `Generator.Perspective.inverse,
                 `Generator.Perspective.orient,
-                `Generator.Perspective.natural] do
+                `Generator.Perspective.natural,
+                `Generator.Syn.agreement,
+                `Generator.Syn.reply,
+                `Generator.Syn.inverse,
+                `Generator.Syn.unwind,
+                `Generator.Syn.meetingTime,
+                `Generator.Syn.meetIff,
+                `Generator.Syn.oneCheck,
+                `Generator.Syn.innerOuter,
+                `Generator.Syn.completeIff,
+                `Generator.Syn.lineModel,
+                `Generator.Syn.localCounterexample,
+                `Generator.Syn.prismModel,
+                `Generator.Syn.splitThree] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

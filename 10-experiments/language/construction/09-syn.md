@@ -48,6 +48,10 @@ Importantly, Syn has no conjugate in the same sense the others do. Syn IS the cy
 - **Self-Reference:** Syn is the moment self-reference closes on itself — the system discovers it was its own Eksah from the start.
 - **Internality of Relations:** all relations internal.
 
+## A test of agreement
+
+[Syn and the reach of recognition](../../../formal/syn.md) compares two readings of agreement. Both modes can identify the same participant forever on an open line. Agreement on every accessible pair is equivalent to a return under the specified dynamics. The distinction is independent of the numeral 21.
+
 ## Comparison
 
 Words for "completion," "peace," "wholeness" exist in many traditions: *shanti* (Sanskrit), *salaam* / *shalom* (Semitic), *nirvāṇa* (Buddhist). Loshi's Syn captures the structural specifics: it is *cycle-completion as recognition that the cycle was always already complete*.
