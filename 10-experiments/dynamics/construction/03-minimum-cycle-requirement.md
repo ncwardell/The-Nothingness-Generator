@@ -10,6 +10,10 @@
 
 A triangle containing $A$ and $-A$ would have to join them by an edge. That would violate the witness policy. The minimum witness cycle instead uses $A,B,C$, whose compensators can lie elsewhere in the totality. [Topology](../../topology/topology.md) supplies matching partners for all three.
 
+## If the reference also has a mate
+
+An independent reference with a distinct mate raises the site bound to four. A [directed four-cycle](../../../formal/minimum.md#keep-a-distinction-readable) attains it even with reciprocal edges forbidden. Requiring **two successive advances** to stay out of the starting pair is stronger. With one-step spacing this requires three whole pairs. See [what one readable pair adds](../../../formal/paired-witness.md).
+
 ## Control
 
 If mutual witnessing between non-complements is allowed, $A\leftrightarrow B$ and $-A\leftrightarrow -B$ satisfy incoming and outgoing witnessing while all contributions balance. That countermodel isolates the no-return rule. The triangle is minimal for the stated policy. Its dynamical stability still depends on an update and an observable.

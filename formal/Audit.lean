@@ -74,7 +74,20 @@ run_cmd do
                 `Generator.Persistence.Square.edges,
                 `Generator.Persistence.Square.symmetric,
                 `Generator.Persistence.Square.sustained,
-                `Generator.Persistence.Square.sameCounts] do
+                `Generator.Persistence.Square.sameCounts,
+                `Generator.Separation.distinct,
+                `Generator.Separation.minimum,
+                `Generator.Separation.counts,
+                `Generator.Separation.cyclePairs,
+                `Generator.Separation.decodeIff,
+                `Generator.Separation.propagate,
+                `Generator.Separation.prism,
+                `Generator.Separation.minimumFromOne,
+                `Generator.Separation.Examples.attained,
+                `Generator.Separation.Examples.dropSingle,
+                `Generator.Separation.Examples.dropDouble,
+                `Generator.Separation.Examples.dropOpening,
+                `Generator.Separation.Examples.larger] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

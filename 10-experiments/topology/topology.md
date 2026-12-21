@@ -4,7 +4,7 @@ The experiment separates the relations that balance an element from the relation
 
 ## Commitments
 
-The construction below starts with a witness policy. An [alternative proof in Lean](../../formal/README.md) derives the minimum prism from equal status, detectable order and a fork in a finite two-operation system. It makes the two starting points separately testable.
+The construction below starts with a witness policy. An [alternative proof in Lean](../../formal/README.md) derives the minimum prism from equal status, detectable order and a fork in a finite two-operation system. A [second proof](../../formal/paired-witness.md) replaces equal status with a matching, two spacing rules and one readable pair. The table describes the original construction.
 
 | Rule | Admitted structure | Consequence |
 |---|---|---|

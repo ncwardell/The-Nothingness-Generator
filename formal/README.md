@@ -23,7 +23,7 @@ Can an observer tell, just from the final position, in which order two operation
 
 The last condition is local. A demand for unbounded branching of histories without immediate returns would imply it, since without a fork every first move has at most one continuation at every step.
 
-**Theorem.** Conditions 1–3 alone force at least six positions. With the fork in condition 4, at six, after naming the operations appropriately, the six positions form two matched triangles with opposite rotation. No separate assumption of connectivity, inverse moves, triangle size or handedness enters the lower bound or classification.
+**Theorem.** Conditions 1–3 alone force at least six positions. At six, the fork in condition 4 selects the moves up to renaming. The positions form two matched triangles with opposite rotation. No separate assumption of connectivity, inverse moves, triangle size or handedness enters the lower bound or classification.
 
 ### How it works
 
@@ -46,6 +46,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 
 | Source | Lean declarations | Scope |
 |---|---|---|
+| [Paired witness](Proofs/Separation.lean) | Separation.minimum, minimumFromOne, counts, propagate, prism, Examples | [One readable pair](paired-witness.md) plus two spacing rules forces opposite triangles at minimum size. |
 | [Commitments](Proofs/Commitments.lean) | Core.sixWithoutFork, forkIff, twoFlips, alternating, threeUnequal | Separates the lower bound from the choice of moves. |
 | [Persistence](Proofs/Persistence.lean) | Persistence.minimumTwo, pair, minimumFour, Square.sustained, Square.sameCounts | Sharp bounds on sites under two different readout requirements. |
 | [Local counts](Proofs/LocalCount.lean) | LocalCount.oneIff, exactly, oneOrigin, threeCycle | Necessary and sufficient two-step test for Fibonacci counts on arbitrary sets. |

@@ -86,6 +86,31 @@ class Checks(unittest.TestCase):
             print(f'{n} positions: {forked} forked, {alternating} alternating')
             self.assertEqual((forked, alternating), (240, 120) if n == 6 else (0, 0))
 
+    def test_local_separation(self):
+        # Fix one matching, covering all fixed-point-free involutions up to
+        # relabeling. Include every total advance, even non-bijections.
+        for n in (2, 4, 6):
+            k = n // 2
+            sites = range(n)
+            p = tuple((x + k) % n for x in sites)
+            spaced = opened = 0
+            for r in itertools.product(sites, repeat=n):
+                if not all(r[x] % k != x % k and r[r[x]] % k != x % k
+                           for x in sites):
+                    continue
+                spaced += 1
+                self.assertTrue(all(counts(r, p, x, 2)[2] == 3 for x in sites))
+                split = [r[p[x]] % k != r[x] % k for x in sites]
+                if not any(split):
+                    continue
+                opened += 1
+                self.assertTrue(all(split))
+                for x in sites:
+                    self.assertEqual(r[r[r[x]]], x)
+                    self.assertEqual(p[r[p[x]]], r[r[x]])
+            self.assertEqual((spaced, opened), (136, 8) if n == 6 else (0, 0))
+            print(f'{n} sites, fixed matching: {spaced} spaced, {opened} split')
+
     def test_arbitrary_maps(self):
         # No assumptions of symmetry, distinct moves, or invertibility.
         for n in range(1, 5):

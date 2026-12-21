@@ -12,6 +12,8 @@ The Nothingness Generator is a method for generating structure from three minima
 
 [Minimum commitments and counterexamples](formal/minimum.md) gives the short version. Two positions can retain a relative distinction. Four suffice with a separate paired witness. Equal status and detectable order force at least six in a finite two-move model. At six, a further branching condition selects the prism. Fibonacci counts alone cannot identify it.
 
+There is also a [route through a single readable pair](formal/paired-witness.md). Require the first two advances from each site to stay outside its starting pair. At minimum size, if the two poles of even one pair advance into different pairs, opposite triangle orientations follow everywhere.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.
