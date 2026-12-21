@@ -4,3 +4,6 @@ import Proofs.Balance
 import Proofs.Witness
 import Proofs.Timeline
 import Proofs.Articulation
+import Proofs.Commitments
+import Proofs.LocalCount
+import Proofs.Persistence

@@ -16,6 +16,10 @@ $$u_{n+1}=u_n+v_n,\qquad v_{n+1}=u_n.$$
 
 The totals for lengths $0,1,2,3,4,5$ are $1,2,3,5,8,13$. For example the three length-two histories are $RR,RP,PR$. The transition matrix has trace $1$ and determinant $-1$, hence characteristic polynomial $x^2-x-1$. Its roots sum to $1$ and multiply to $-1$. This recovers the [algebraic signature](../../mathematics/algebra/construction/01-the-self-reference-equation.md) without using node labels. Its expanding ratio describes history counts. Spatial lengths remain unspecified.
 
+## The exact local test
+
+With two total deterministic moves and the same no-return rule, **three surviving two-step histories at every site** are necessary and sufficient for the Fibonacci counts at every length. The result applies even to infinite sets and noninvertible moves. See the [proof and small counterexamples](../../../formal/minimum.md#count-histories).
+
 ## A link to Loshi
 
 Read an advance as zero and a crossing as one. A history of length $n$ gives an $n$-digit binary string without adjacent ones. Read from left to right with weights $F_{n+1}$ down to $F_2$. By the [normal-form proof](../../mathematics/arithmetic/construction/10-zeckendorf-composition.md), these strings encode exactly the integers from zero through $F_{n+2}-1$ once each. For $n=3$, $PRP$ reads $101$, hence $3+1=4$, the numeral *Lo Eksah*. Assigning Fibonacci place values is the additional linguistic convention. The adjacency constraint already follows from the walk rule.

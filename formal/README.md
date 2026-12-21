@@ -10,7 +10,9 @@ python3 checks/homogeneous.py
 
 The Lake project uses Lean's standard library. [The workflow](../.github/workflows/lean.yml) runs on pushes, pull requests and manual dispatch. It checks the formal statements below. Changes to prose, the proposed meanings of words and numerical agreement with nature still require review.
 
-## A new route to the prism
+[Minimum commitments and counterexamples](minimum.md) separates persistent readout, the size bound and the exact condition for Fibonacci counts.
+
+## A route to the prism
 
 Can an observer tell, just from the final position, in which order two operations occurred? Consider the smallest system with these properties.
 
@@ -21,7 +23,7 @@ Can an observer tell, just from the final position, in which order two operation
 
 The last condition is local. A demand for unbounded branching of histories without immediate returns would imply it, since without a fork every first move has at most one continuation at every step.
 
-**Theorem.** Every such system has at least six positions. At six, after naming the operations appropriately, the six positions form two matched triangles with opposite rotation. No separate assumption of connectivity, inverse moves, triangle size or handedness enters the lower bound or classification.
+**Theorem.** Conditions 1–3 alone force at least six positions. With the fork in condition 4, at six, after naming the operations appropriately, the six positions form two matched triangles with opposite rotation. No separate assumption of connectivity, inverse moves, triangle size or handedness enters the lower bound or classification.
 
 ### How it works
 
@@ -44,6 +46,9 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 
 | Source | Lean declarations | Scope |
 |---|---|---|
+| [Commitments](Proofs/Commitments.lean) | Core.sixWithoutFork, forkIff, twoFlips, alternating, threeUnequal | Separates the lower bound from the choice of moves. |
+| [Persistence](Proofs/Persistence.lean) | Persistence.minimumTwo, pair, minimumFour, Square.sustained, Square.sameCounts | Sharp bounds on sites under two different readout requirements. |
+| [Local counts](Proofs/LocalCount.lean) | LocalCount.oneIff, exactly, oneOrigin, threeCycle | Necessary and sufficient two-step test for Fibonacci counts on arbitrary sets. |
 | [Minimal](Proofs/Minimal.lean) | Generator.lowerBound, Model.distinct, Model.exhaustive, Model.rotate, Model.exchange, Model.prism | Arbitrary finite systems as defined above. Model names one move using orient. |
 | [Concrete prism](Proofs/Minimal.lean) | Prism.attainable, Prism.connected | An explicit six-position witness and reachability. |
 | [Histories](Proofs/Minimal.lean) | onlyRetrace, count | Actual two-step returns and the history count for every natural length at minimum size. |
@@ -55,7 +60,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 
 The language result specifies a graph. Reading the second verse as reciprocal, and the fourth as a mediated self-reference at a different resolution, are interpretations. A one-letter history here can represent a move on the prism or a role in a word. Equal counts do not identify the two meanings.
 
-[Independent enumeration](../checks/homogeneous.py) checks all ordered permutation pairs through size six. The reduction to permutations follows from finiteness and equal status. The program tests commuting bijections, a sufficient form of equal status. At size six it finds 240 ordered labeled instances. The enumeration also checks the five-step visits and six-step tours. [Additional examples](../checks/verify.py) exercise arithmetic, the witness readout, traversal and Loshi numerals.
+[Independent enumeration](../checks/homogeneous.py) checks all ordered permutation pairs through size six. The reduction to permutations follows from finiteness and equal status. The program tests commuting bijections, a sufficient form of equal status. At size six it finds 240 ordered labeled instances with a fork and 120 without. It also checks all pairs of total maps through four sites against the local counting test through length eight. The enumeration also checks the five-step visits and six-step tours. [Additional examples](../checks/verify.py) exercise arithmetic, the witness readout, traversal and Loshi numerals.
 
 ## Extending coverage
 

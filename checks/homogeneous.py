@@ -27,9 +27,18 @@ def orders(n):
             continue
         if compose(a, b) == compose(b, a):
             continue
-        if any(a[m[x]] != x and b[m[x]] != x
-               for x in indices for m in (a, b)):
-            yield (b, a) if compose(a, a) == indices else (a, b)
+        yield a, b
+
+
+def counts(a, b, start, length):
+    """Keep multiplicities for identical endpoints, rejecting two-step returns."""
+    states = [(None, start)]
+    output = [1]
+    for _ in range(length):
+        states = [(x, move[x]) for prev, x in states for move in (a, b)
+                  if move[x] != prev]
+        output.append(len(states))
+    return output
 
 
 def trace(w, opposite=True):
@@ -52,11 +61,21 @@ def words(n):
 class Checks(unittest.TestCase):
     def test_minimum(self):
         for n in range(1, 7):
-            models = list(orders(n))
-            print(f'{n} positions: {len(models)} ordered labeled solutions')
-            self.assertEqual(len(models), 240 if n == 6 else 0)
-            for r, p in models:
-                ident = tuple(range(n))
+            ident = tuple(range(n))
+            forked = alternating = 0
+            for a, b in orders(n):
+                fork = any(a[m[x]] != x and b[m[x]] != x
+                           for x in ident for m in (a, b))
+                both = compose(a, a) == compose(b, b) == ident
+                self.assertEqual(fork, not both)
+                if both:
+                    alternating += 1
+                    self.assertEqual(counts(a, b, 0, 7), [1] + [2] * 7)
+                    # Compose only for enumerating the sites, not the paths.
+                    r, p = compose(a, b), b
+                else:
+                    forked += 1
+                    r, p = (b, a) if compose(a, a) == ident else (a, b)
                 rr = compose(r, r)
                 self.assertEqual(compose(r, rr), ident)
                 self.assertEqual(compose(p, p), ident)
@@ -64,6 +83,21 @@ class Checks(unittest.TestCase):
                 for i in ident:
                     self.assertEqual({i, r[i], rr[i], p[i], r[p[i]], rr[p[i]]},
                                      set(ident))
+            print(f'{n} positions: {forked} forked, {alternating} alternating')
+            self.assertEqual((forked, alternating), (240, 120) if n == 6 else (0, 0))
+
+    def test_arbitrary_maps(self):
+        # No assumptions of symmetry, distinct moves, or invertibility.
+        for n in range(1, 5):
+            passed = 0
+            for a, b in itertools.product(itertools.product(range(n), repeat=n), repeat=2):
+                if not all(counts(a, b, x, 2)[2] == 3 for x in range(n)):
+                    continue
+                passed += 1
+                for x in range(n):
+                    self.assertEqual(counts(a, b, x, 8), [1,2,3,5,8,13,21,34,55])
+            print(f'{n} positions: {passed} pairs pass the local count test')
+        self.assertEqual(counts((0, 1), (1, 1), 0, 3), [1,2,3,2])
 
     def test_witness_policy(self):
         # Normalize the witness to (0, +1). The target then has four possible

@@ -51,7 +51,30 @@ run_cmd do
                 `Generator.Articulation.everyChoice,
                 `Generator.Articulation.boundary,
                 `Generator.Articulation.readBit,
-                `Generator.Articulation.faithful] do
+                `Generator.Articulation.faithful,
+                `Generator.Core.mixed,
+                `Generator.Core.forkIff,
+                `Generator.Core.composite,
+                `Generator.Core.sixWithoutFork,
+                `Generator.Core.twoFlips,
+                `Generator.Core.alternating,
+                `Generator.Core.threeUnequal,
+                `Generator.LocalCount.separate,
+                `Generator.LocalCount.fromTwo,
+                `Generator.LocalCount.continuation,
+                `Generator.LocalCount.allLengths,
+                `Generator.LocalCount.exactly,
+                `Generator.LocalCount.oneIff,
+                `Generator.LocalCount.oneOrigin,
+                `Generator.LocalCount.threeCycle,
+                `Generator.Persistence.minimumTwo,
+                `Generator.Persistence.pair,
+                `Generator.Persistence.minimumFour,
+                `Generator.Persistence.Square.balanced,
+                `Generator.Persistence.Square.edges,
+                `Generator.Persistence.Square.symmetric,
+                `Generator.Persistence.Square.sustained,
+                `Generator.Persistence.Square.sameCounts] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

@@ -8,6 +8,10 @@
 
 The Nothingness Generator is a method for generating structure from three minimal postulates — Conservation ($\Sigma = 0$), Existence ($\exists$), and Internality (no outside) — by holding their productive tension and tracking what it requires. It is not a falsifiable physics theory and not a Hilbert-style formal system. It is structural metaphysics in the Pythagorean-Platonic lineage, articulated with the discipline of paraconsistent dialectical logic and tested by what it generates when applied across domains.
 
+## What is forced?
+
+[Minimum commitments and counterexamples](formal/minimum.md) gives the short version. Two positions can retain a relative distinction. Four suffice with a separate paired witness. Equal status and detectable order force at least six in a finite two-move model. At six, a further branching condition selects the prism. Fibonacci counts alone cannot identify it.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.
