@@ -2,6 +2,11 @@
 import itertools
 import unittest
 
+if __package__:
+    from .unfold import locate, probe, rebuild
+else:
+    from unfold import locate, probe, rebuild
+
 
 def compose(a, b):
     return tuple(a[j] for j in b)
@@ -237,6 +242,76 @@ class Checks(unittest.TestCase):
                     self.assertEqual(neighbors(b), {a % k, c % k})
             print(f'{n} sites: matching sets {weak}, distinct endpoint reports {strong}')
             self.assertEqual((weak, strong), {2:(4,0), 4:(24,0), 6:(168,8)}[n])
+
+    def test_blind_reconstruction(self):
+        # Input to probe consists solely of word comparisons. Use the
+        # original permutations only for validation and to answer queries.
+
+        for n in (6, 8):
+            p = matching(n)
+            half = n // 2
+            tested = 0
+            for r in itertools.permutations(range(n)):
+                if not all(len({x % half, r[x] % half, r[r[x]] % half}) == 3
+                           and x % half in (r[r[x]] % half, r[p[r[x]]] % half)
+                           for x in range(n)):
+                    continue
+                tested += 1
+
+                def visit(word):
+                    x = 0
+                    for b in word:
+                        x = (r if b == 'R' else p)[x]
+                    return x
+
+                def same(u, v):
+                    self.assertLessEqual(max(len(u), len(v)), depth)
+                    return visit(u) % half == visit(v) % half
+
+                for depth in range(1, half + 1):
+                    k = probe(depth, same)
+                    if k is not None:
+                        break
+                self.assertEqual(k, half)
+                self.assertEqual(depth, half // 2 + 1)
+                graph = rebuild(k)
+                actual = {(i, side): visit('R' * i + ('P' if side < 0 else ''))
+                          for i, side in graph}
+                self.assertEqual(set(actual.values()), set(range(n)))
+                for site, (a, b) in graph.items():
+                    self.assertEqual((actual[a], actual[b]), (r[actual[site]], p[actual[site]]))
+                for size in range(8):
+                    for word in itertools.product('RP', repeat=size):
+                        self.assertEqual(actual[locate(word, k)], visit(word))
+            self.assertEqual(tested, {6: 8, 8: 48}[n])
+
+    def test_view_thresholds(self):
+
+        # Build the endpoint partitions of all legal histories through d.
+        # Compare equality classes independently of names and site numbers.
+        def view(k, d, see_pair):
+            ids = {}
+            report = []
+            level = [(0, False, False)]
+            for _ in range(d + 1):
+                following = []
+                for i, pole, crossed in level:
+                    pos = i if k is None else i % k
+                    key = pos if see_pair else (pos, pole)
+                    report.append(ids.setdefault(key, len(ids)))
+                    following.append((i + (-1 if pole else 1), pole, False))
+                    if not crossed:
+                        following.append((i, not pole, True))
+                level = following
+            return report
+
+        for d in range(2, 11):
+            for see_pair in (True, False):
+                line = view(None, d, see_pair)
+                for k in range(3, 24):
+                    bound = 2*d - (1 if see_pair else 2)
+                    self.assertEqual(view(k, d, see_pair) == line, k > bound)
+            self.assertIsNone(probe(d, lambda u, v: False))
 
     def test_output_pair(self):
         # Recognition and replies imply invertibility (Origins.localModel

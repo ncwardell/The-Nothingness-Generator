@@ -24,6 +24,8 @@ There is also a [route through a single readable pair](formal/paired-witness.md)
 
 [Reversing the inputs](formal/origins.md#does-reversing-the-inputs-recover-the-original-pair) tests whether the same two input pairs in opposite orders yield the same underlying pair. Local recognition and reciprocity force a pairing of the outputs. Two opposite squares show why that pairing can differ from the original even when every observer distinguishes the poles.
 
+[How far must articulation go?](formal/unfolding.md) Under local recognition and reciprocal replies, observing the first return to a starting pair determines the whole reachable structure. An open chain cannot be certified from any finite traversal. Fibonacci counts are identical in both cases. Which paths reach the same pair supplies the missing information.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.
