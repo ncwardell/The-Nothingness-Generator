@@ -19,3 +19,4 @@ import Proofs.Perspective
 import Proofs.Syn
 import Proofs.SynQuestions
 import Proofs.SynLocal
+import Proofs.Origins

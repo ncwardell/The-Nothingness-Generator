@@ -65,3 +65,5 @@ All eight describe the same paired prism up to naming. The proof in [SynLocal.le
 ## What remains open
 
 The theorem explains how local agreement could produce a full cycle. It does not derive the proposed agreement from the three framework postulates, the word order or the number 21. The next question is why the **endpoint** should retain both earlier participants as structurally available alternatives. That choice is precisely where the open line and the triangle part company.
+
+[Shared origins and separate perspectives](../../../formal/origins.md) restates the question in terms of order. When two paths traverse the same relationship in opposite directions, why should their next sites belong to the same pair?

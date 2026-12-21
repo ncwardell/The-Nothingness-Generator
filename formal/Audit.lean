@@ -235,7 +235,17 @@ run_cmd do
                 `Generator.SynLocal.Controls.square,
                 `Generator.SynLocal.Controls.oneOff,
                 `Generator.SynLocal.Controls.weakSets,
-                `Generator.SynLocal.Controls.infiniteCopies] do
+                `Generator.SynLocal.Controls.infiniteCopies,
+                `Generator.Origins.peel,
+                `Generator.Origins.localModel,
+                `Generator.Origins.ordered,
+                `Generator.Origins.reversed,
+                `Generator.Origins.separate,
+                `Generator.Origins.sameOutputIff,
+                `Generator.Origins.oppositeOutputs,
+                `Generator.Origins.dependenceIff,
+                `Generator.Origins.openLine,
+                `Generator.Origins.Control.confluent] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."
