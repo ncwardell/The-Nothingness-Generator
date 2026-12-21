@@ -9,3 +9,4 @@ import Proofs.LocalCount
 import Proofs.Persistence
 import Proofs.Separation
 import Proofs.Visibility
+import Proofs.Reference

@@ -4,6 +4,8 @@ A pair of opposite signs carries a distinction. Imagine following the witness ed
 
 If this works for even one pair, the smallest system satisfying the spacing rules below has two triangles, and their directions must be opposite. [The Lean proof](Proofs/Separation.lean) uses no assumption of equal status, connectivity, invertibility of the advance, or a prescribed triangle.
 
+[A derivation from stronger observational commitments](repeatable-reference.md) shows when the three conditions below follow and why simple persistence falls short.
+
 ## Assumptions
 
 A nonempty finite set of sites has a mate operation P and one deterministic total advance R. Every site has a different mate and taking the mate twice restores the original. Write [x] for the unordered pair containing x and Px. The three conditions are

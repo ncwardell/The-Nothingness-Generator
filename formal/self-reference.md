@@ -2,6 +2,8 @@
 
 **Retention alone leaves every spacing rule and the readable-pair requirement open.** It matters what the observer can read. This analysis uses the [existing definition](Proofs/Persistence.lean) of retention. A fixed comparison with an internal witness tells two alternatives apart after every common advance, starting at step zero. R is the advance and P exchanges the two poles of each pair. The evolved alternatives Rⁿx and Rⁿ(Px) need not still be mates.
 
+[Can a reference renew itself?](repeatable-reference.md) derives both spacing rules under stronger conditions and proves exactly which extra observation recovers a readable pair.
+
 ## Keeping a distinction and revealing it
 
 If two alternatives ever reach the very same site, comparison with the same witness must give the same answer. Thus retention prevents merger. Moving to opposite poles of the same pair can preserve the answer indefinitely.

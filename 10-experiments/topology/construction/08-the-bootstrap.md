@@ -23,4 +23,6 @@ There is a simpler evolution that keeps the pair matched throughout. Track $x_t=
 
 As a control, allow the witness to read only the degree of the target. Every node has the same degree. Even a third node then fails to distinguish the poles. The choice of comparison does essential work. See [observational persistence](../../dynamics/construction/01-collapse-pressure.md).
 
+[Repeatable reference](../../../formal/repeatable-reference.md) tests this orbit comparison before assuming triangles. It separates keeping up with moving targets from recovering the original reference, and asks what a whole pair can observe without naming a pole.
+
 A separate question survives. Can the pattern of allowed **histories** recover the same polynomial without those labels? [Topic 09](09-walks.md) gives a conditional construction.

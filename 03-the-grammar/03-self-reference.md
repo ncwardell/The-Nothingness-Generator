@@ -28,6 +28,8 @@ Take two signs $x=\pm1$ and a reference sign $w$ carried by an internal context.
 
 The witness is a third **role** relative to a polar distinction. [Dynamics](../10-experiments/dynamics/dynamics.md) asks what follows if a separate, non-complement node must fill it. The [vacuum experiment](../10-experiments/physics/vacuum/vacuum.md) asks whether a physical interaction or record could do so. Each proposal has its own conditions for success.
 
+[Formal counterexamples](../formal/self-reference.md) show that keeping a distinction readable does not force spacing or orientation. A [stronger observational model](../formal/repeatable-reference.md) derives spacing using repeatable orbit access and a comparison that needs no preferred pole of its reference.
+
 ## What follows
 
 [Internality of relations](04-internality-of-relations.md) applies to the registration itself. The [boundary](05-boundary.md) separates this claim from any particular recursion, geometry or physical realization.

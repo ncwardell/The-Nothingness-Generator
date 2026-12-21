@@ -14,6 +14,8 @@ The Nothingness Generator is a method for generating structure from three minima
 
 There is also a [route through a single readable pair](formal/paired-witness.md). Require the first two advances from each site to stay outside its starting pair. At minimum size, if the two poles of even one pair advance into different pairs, opposite triangle orientations follow everywhere.
 
+[Does sustained self-reference imply these rules?](formal/self-reference.md) A moving observer can preserve a distinction and still lose its starting reference. [Repeatable access and an unordered reference pair](formal/repeatable-reference.md) are enough to derive both spacing rules and the readable pair.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.

@@ -73,6 +73,26 @@ def matching(n):
     return tuple((x + n // 2) % n for x in range(n))
 
 
+def orbit(r, w):
+    reached = set()
+    while w not in reached:
+        reached.add(w)
+        w = r[w]
+    return reached
+
+
+def invariant_pair_test(r, p):
+    """Search for an unordered reference and targets in different symmetry orbits.
+
+    A relation can distinguish the inputs exactly when no symmetry fixing
+    the reference pair as a set takes one target to its mate.
+    """
+    group = [f for f in itertools.permutations(range(len(r)))
+             if compose(f, r) == compose(r, f) and compose(f, p) == compose(p, f)]
+    return any(not any(f[w] in (w, p[w]) and f[x] == p[x] for f in group)
+               for w in range(len(r)) for x in range(len(r)))
+
+
 class Checks(unittest.TestCase):
     def test_minimum(self):
         for n in range(1, 7):
@@ -125,6 +145,47 @@ class Checks(unittest.TestCase):
                     self.assertEqual(p[r[p[x]]], r[r[x]])
             self.assertEqual((spaced, opened), (136, 8) if n == 6 else (0, 0))
             print(f'{n} sites, fixed matching: {spaced} spaced, {opened} split')
+
+    def test_reference(self):
+        for n in (2, 4, 6):
+            sites = range(n)
+            p = matching(n)
+            surveyed = passed = 0
+            for r in itertools.product(sites, repeat=n):
+                reached = [orbit(r, w) for w in sites]
+
+                def reads(w, x):
+                    return (x in reached[w]) != (p[x] in reached[w])
+
+                full = [all(reads(w, x) for x in sites) for w in sites]
+                repeat = [full[w] and reads(r[w], w) for w in sites]
+                anchor = any(repeat[w] and repeat[p[w]] for w in sites)
+                self.assertEqual(anchor, all(full))
+                if not anchor:
+                    continue
+                surveyed += 1
+                test = invariant_pair_test(r, p)
+                self.assertEqual(test, any(r[p[x]] not in (r[x], p[r[x]]) for x in sites))
+                if test:
+                    passed += 1
+                    self.assertTrue(all(r[x] not in (x, p[x]) and
+                                        r[r[x]] not in (x, p[x]) for x in sites))
+            print(f'{n} sites: {surveyed} repeatable surveys, {passed} also pass pair test')
+            self.assertEqual((surveyed, passed), {2:(1,0), 4:(2,0), 6:(16,8)}[n])
+
+    def test_repeat_original_pair(self):
+        r = (0, 0, 3, 2)
+        p = matching(4)
+        self.assertTrue(invariant_pair_test(r, p))
+        for ref in (1, 3):
+            for x in range(4):
+                w, a, b = ref, x, p[x]
+                seen = set()
+                while (w, a, b) not in seen:
+                    seen.add((w, a, b))
+                    self.assertNotEqual(a in orbit(r, w), b in orbit(r, w))
+                    w, a, b = r[w], r[a], r[b]
+        self.assertFalse(orbit(r, r[1]) & {1, 3})
 
     def test_visibility(self):
         for n in (2, 4, 6):

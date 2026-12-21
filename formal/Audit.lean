@@ -95,7 +95,25 @@ run_cmd do
                 `Generator.Visibility.compareClass,
                 `Generator.Visibility.Controls.parallelControl,
                 `Generator.Visibility.Controls.singleFails,
-                `Generator.Visibility.Controls.doubleFails] do
+                `Generator.Visibility.Controls.doubleFails,
+                `Generator.Reference.obstruction,
+                `Generator.Reference.construct,
+                `Generator.Reference.returns,
+                `Generator.Reference.stable,
+                `Generator.Reference.sustained,
+                `Generator.Reference.visibilityIff,
+                `Generator.Reference.minimum,
+                `Generator.Reference.spacing,
+                `Generator.Reference.forcePrism,
+                `Generator.Reference.repeatable,
+                `Generator.Reference.fromAnchor,
+                `Generator.Reference.anchorIff,
+                `Generator.Reference.derive,
+                `Generator.Reference.realized,
+                `Generator.Reference.parallelFails,
+                `Generator.Reference.pauseFails,
+                `Generator.Reference.drainRetention,
+                `Generator.Reference.recheckFails] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."
