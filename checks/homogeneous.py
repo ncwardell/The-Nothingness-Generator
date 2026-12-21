@@ -146,6 +146,27 @@ class Checks(unittest.TestCase):
             self.assertEqual((spaced, opened), (136, 8) if n == 6 else (0, 0))
             print(f'{n} sites, fixed matching: {spaced} spaced, {opened} split')
 
+    def test_nested_records(self):
+        # Reduce a history from the leaves upward, keeping the two roles ordered.
+        def observe(path):
+            while len(path) > 1:
+                path = list(zip(path, path[1:]))
+            return path[0]
+
+        echo = (1, 0, 3, 2)
+        for x in range(4):
+            path = [x]
+            for _ in range(10):
+                path.append(echo[path[-1]])
+            for n in range(9):
+                v = observe(path[:n + 1])
+                reverse = [path[n]]
+                for _ in range(n):
+                    reverse.append(echo[reverse[-1]])
+                self.assertEqual(v, observe(reverse[::-1]))
+                self.assertNotEqual(v, observe(path[1:n + 2]))
+                self.assertEqual(v, observe(path[2:n + 3]))
+
     def test_renewal(self):
         # No coverage, connectivity, or permutation filter. Answers are
         # required only on a single returning orbit.

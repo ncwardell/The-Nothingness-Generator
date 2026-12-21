@@ -13,3 +13,4 @@ import Proofs.Reference
 import Proofs.Loshi
 import Proofs.Renewal
 import Proofs.Lo
+import Proofs.Shiloshi

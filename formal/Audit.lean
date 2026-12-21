@@ -150,7 +150,16 @@ run_cmd do
                 `Generator.Lo.offPair,
                 `Generator.Lo.uniformChoice,
                 `Generator.Lo.classification,
-                `Generator.Lo.exchange] do
+                `Generator.Lo.exchange,
+                `Generator.Shiloshi.natural,
+                `Generator.Shiloshi.endpoints,
+                `Generator.Shiloshi.advanceView,
+                `Generator.Shiloshi.returnIff,
+                `Generator.Shiloshi.inherited,
+                `Generator.Shiloshi.backwards,
+                `Generator.Shiloshi.recoverPast,
+                `Generator.Shiloshi.echoPeriod,
+                `Generator.Shiloshi.control] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

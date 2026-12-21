@@ -53,6 +53,10 @@ The double appearance of Shi in 𐑖𐑰𐑤𐑴𐑖𐑰 is structurally signifi
 
 In linguistics, "I am" is a near-universal first-person construction. Loshi's Shiloshi captures something more specific: the *recognition* of being a self-seeing system. This matches Hofstadter's strange loops, the Cartesian *cogito*, the Buddhist articulation of awareness-of-awareness.
 
+## A formal test of the two occurrences of Shi
+
+[Seeing an act of seeing](../../../formal/shiloshi.md) models the two roles as an ordered comparison. Even arbitrarily deep nesting permits a two-step cycle. This tests a proposed reading of the compound.
+
 ## Transferability
 
 **Engages:** Self-Reference at a higher order (recognition of self-reference) + Polarity (inner/outer).
