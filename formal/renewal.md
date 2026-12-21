@@ -2,6 +2,8 @@
 
 A pair can participate in a distinction without having an intrinsically preferred pole. The [Loshi interpretation](loshi.md) suggests asking which member of the pair can answer a particular other pair. Here we remove the earlier assumption that a reference can already survey the system.
 
+[The Shiloshi test](shiloshi.md) asks when a longer cycle can be inferred from observations. The ordered reading admits a two-cycle. A different test identifies the shared participant after hiding sender and receiver.
+
 ## Inputs
 
 Keep the sites, one deterministic advance R, and the fixed-point-free pairing P. Write [x] for the pair containing x. Reachability includes a path of zero steps.

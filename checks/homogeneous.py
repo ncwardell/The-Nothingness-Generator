@@ -167,6 +167,57 @@ class Checks(unittest.TestCase):
                 self.assertNotEqual(v, observe(path[1:n + 2]))
                 self.assertEqual(v, observe(path[2:n + 3]))
 
+    def test_shiloshi(self):
+        # Each act retains only its two participants. The readout also
+        # works when its arguments are presented in the opposite order.
+        def resolves(a, b, c):
+            left, right = {a, b}, {b, c}
+            return len(left) == len(right) == 2 and left & right == {b}
+
+        for n in (2, 4, 6):
+            sites = range(n)
+            p = matching(n)
+            half = n // 2
+            counts_by_stage = [0, 0, 0]
+            for r in itertools.product(sites, repeat=n):
+                # Path starts at 0 without loss of generality by relabeling.
+                path = [0]
+                for _ in range(n + 2):
+                    path.append(r[path[-1]])
+                end = next(i for i in range(1, n + 1) if path[i] in path[:i])
+                start = path.index(path[end])
+                length = end - start
+                windows = list(zip(path, path[1:], path[2:]))
+                ok = [resolves(*w) for w in windows]
+                self.assertEqual(all(ok), length > 2)
+                if len(set(r)) == n:
+                    self.assertEqual(ok[0], length > 2)
+                for i, success in enumerate(ok):
+                    if success and i + 3 > n:
+                        self.assertGreaterEqual(i, start)
+                        self.assertGreater(length, 2)
+                # For the sharper bound, verify self-recognition at all sites.
+                if any(p[z] in orbit(r, z) for z in sites):
+                    continue
+                self.assertEqual(ok, [resolves(*(v % half for v in w)) for w in windows])
+                for i, success in enumerate(ok):
+                    if success and i + 3 > half:
+                        self.assertGreaterEqual(i, start)
+                        self.assertGreater(length, 2)
+                if not all(r[r[z]] in (z, p[z]) or r[p[r[z]]] in (z, p[z])
+                           for z in path[:end]):
+                    continue
+                counts_by_stage[0] += 1
+                counts_by_stage[1] += ok[0]
+                counts_by_stage[2] += ok[1]
+                if n == 6 and ok[1]:
+                    for z in sites:
+                        self.assertEqual(r[r[r[z]]], z)
+                        self.assertEqual(p[r[p[z]]], r[r[z]])
+            print(f'{n} sites, start 0: eligible, first test, second test = {counts_by_stage}')
+            if n == 6:
+                self.assertEqual(counts_by_stage[2], 8)
+
     def test_renewal(self):
         # No coverage, connectivity, or permutation filter. Answers are
         # required only on a single returning orbit.

@@ -52,6 +52,7 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 | [Renewal](Proofs/Renewal.lean) | Renewal.minimum, mirror, recoverAnchor, prism, Controls | [One returning orbit](renewal.md) and pair replies recover the opposite cycle without a global survey premise. |
 | [Lo](Proofs/Lo.lean) | Lo.noSelfChoice, admissible, uniformChoice, classification | [Contextual selection](../10-experiments/language/construction/14-lo-in-context.md) on the concrete six-site prism. |
 | [Shiloshi](Proofs/Shiloshi.lean) | Shiloshi.returnIff, inherited, recoverPast, echoPeriod, control | [Nested recognition](shiloshi.md) preserves all return times when the roles are kept. |
+| [Shared participant](Proofs/Shared.lean) | Shared.noDecoder, exactly, finiteIff, pairedTest, recallIff, sixTest, Controls | [Hiding the roles](shiloshi.md) tests renewal, transients and the infinite-line counterexample. |
 | [Loshi](Proofs/Loshi.lean) | Loshi.localTest, equivalence, replyLaw, inverse, grammarControl | [Reciprocal seeing](loshi.md) as a proposed interpretation of Genesis II. |
 | [Reference](Proofs/Reference.lean) | Reference.anchorIff, visibilityIff, derive, forcePrism, realized, parallelFails, drainRetention, recheckFails | [Repeatable reference](repeatable-reference.md) gives both spacing rules when an unordered pair can also distinguish poles. |
 | [Visibility](Proofs/Visibility.lean) | Visibility.factor, blindTest, noMerge, invisibleIff, Controls | [Retention and visible differences](self-reference.md) under pair-only observation. |

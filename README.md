@@ -18,6 +18,8 @@ There is also a [route through a single readable pair](formal/paired-witness.md)
 
 [A test suggested by Loshi](formal/renewal.md) starts with one returning orbit. If each site can distinguish itself from its mate and the pairs on that orbit can answer one another, a return longer than two steps forces an oppositely directed orbit on the mates. [Lo in context](10-experiments/language/construction/14-lo-in-context.md) asks how that geometry lets one pair distinguish the poles of another.
 
+[Does seeing oneself seeing require a longer cycle?](formal/shiloshi.md) Ordered acts can nest indefinitely in a two-step system. With role labels removed, identifying the participant common to two acts gives a test for longer cycles under explicit conditions.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.
