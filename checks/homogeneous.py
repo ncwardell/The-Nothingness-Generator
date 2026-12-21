@@ -198,6 +198,18 @@ class Checks(unittest.TestCase):
                     self.assertEqual(r[p[x]] in inner, inner == outer)
             self.assertEqual(passed, 8 if n == 6 else 0)
 
+    def test_syn_questions(self):
+        # On a reflection-symmetric interval, every predicate of one
+        # candidate invariant under reflection depends only on distance.
+        for radius in range(1, 9):
+            outer = range(-radius, radius + 1)
+            inner = range(radius + 1)
+            for q in itertools.product((False, True), repeat=radius + 1):
+                self.assertEqual(any(q[abs(t)] for t in outer),
+                                 any(q[abs(t)] for t in inner))
+            self.assertEqual(len(set(outer) & {-1, 1}), 2)
+            self.assertEqual(len(set(inner) & {-1, 1}), 1)
+
     def test_syn_meeting_time(self):
         # Include even cycles, where the references may meet halfway around.
         for k in range(3, 21):

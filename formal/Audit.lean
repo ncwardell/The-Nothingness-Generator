@@ -202,7 +202,18 @@ run_cmd do
                 `Generator.Syn.lineModel,
                 `Generator.Syn.localCounterexample,
                 `Generator.Syn.prismModel,
-                `Generator.Syn.splitThree] do
+                `Generator.Syn.splitThree,
+                `Generator.SynQuestions.eqAddress,
+                `Generator.SynQuestions.unordered,
+                `Generator.SynQuestions.permitted,
+                `Generator.SynQuestions.distinct,
+                `Generator.SynQuestions.outerTwo,
+                `Generator.SynQuestions.twoIff,
+                `Generator.SynQuestions.binaryIff,
+                `Generator.SynQuestions.bothModes,
+                `Generator.SynQuestions.lineFix,
+                `Generator.SynQuestions.lineUnary,
+                `Generator.SynQuestions.strictGap] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

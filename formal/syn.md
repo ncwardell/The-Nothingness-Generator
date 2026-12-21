@@ -43,3 +43,5 @@ Structural seeing can switch poles and take one step, reaching [R(Px)]. That is 
 On the infinite line starting at coordinate zero on the right-moving copy, the missing address is −1. Its local relationships look just like those of +1. It matters whether the observer can ask about that particular address.
 
 The [formal proofs](Proofs/Syn.lean) include agreement, localCounterexample, meetingTime, meetIff, oneCheck and completeIff. [Independent checks](../checks/homogeneous.py) enumerate total advances on two, four and six sites and test meetings on rings with 3 through 20 pairs. The unbounded claims come from Lean.
+
+[Which questions can expose the difference?](syn-questions.md) compares testing one candidate at a time with identifying two distinct neighbors together.
