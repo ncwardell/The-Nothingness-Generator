@@ -260,7 +260,20 @@ run_cmd do
                 `Generator.OutputPair.connected,
                 `Generator.OutputPair.sameShape,
                 `Generator.OutputPair.squareSurvey,
-                `Generator.OutputPair.squareCounterexample] do
+                `Generator.OutputPair.squareCounterexample,
+                `Generator.Seam.sideStep,
+                `Generator.Seam.mirror,
+                `Generator.Seam.sideSwap,
+                `Generator.Seam.twoSides,
+                `Generator.Seam.uniqueCut,
+                `Generator.Seam.within,
+                `Generator.Seam.whole,
+                `Generator.Seam.sameCut,
+                `Generator.Seam.sameOperations,
+                `Generator.Seam.alignment,
+                `Generator.Seam.boundary,
+                `Generator.Seam.propagate,
+                `Generator.Seam.Control.broken] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

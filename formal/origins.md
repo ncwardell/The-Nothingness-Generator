@@ -95,3 +95,5 @@ There is a smaller proof obligation. **One** reversed encounter with the same or
 This gives a stopping point for the derivation. A reason to preserve one specific pair must come from an independent commitment. Pairing, local recognition, reciprocity, the orbit witness and agreement up to renaming all survive the square. Requiring one exact match in a connected system is already equivalent to the desired conclusion under these assumptions.
 
 [Lean proofs](Proofs/OutputPair.lean) include outputs, unique, shifted, fixedIff, sameSurvey, sameShape, squareCounterexample and connected.
+
+[One separation, many contacts](seam.md) distinguishes preserving the whole cut from preserving each individual mate.

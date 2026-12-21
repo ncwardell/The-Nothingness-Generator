@@ -21,3 +21,4 @@ import Proofs.SynQuestions
 import Proofs.SynLocal
 import Proofs.Origins
 import Proofs.OutputPair
+import Proofs.Seam
