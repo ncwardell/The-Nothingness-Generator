@@ -245,7 +245,22 @@ run_cmd do
                 `Generator.Origins.oppositeOutputs,
                 `Generator.Origins.dependenceIff,
                 `Generator.Origins.openLine,
-                `Generator.Origins.Control.confluent] do
+                `Generator.Origins.Control.confluent,
+                `Generator.OutputPair.natural,
+                `Generator.OutputPair.outputs,
+                `Generator.OutputPair.unique,
+                `Generator.OutputPair.undo,
+                `Generator.OutputPair.shifted,
+                `Generator.OutputPair.inherited,
+                `Generator.OutputPair.alternative,
+                `Generator.OutputPair.retest,
+                `Generator.OutputPair.sameSurvey,
+                `Generator.OutputPair.fixedIff,
+                `Generator.OutputPair.oneEncounter,
+                `Generator.OutputPair.connected,
+                `Generator.OutputPair.sameShape,
+                `Generator.OutputPair.squareSurvey,
+                `Generator.OutputPair.squareCounterexample] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

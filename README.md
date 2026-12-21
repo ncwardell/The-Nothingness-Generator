@@ -22,6 +22,8 @@ There is also a [route through a single readable pair](formal/paired-witness.md)
 
 [Syn and closure](10-experiments/language/construction/16-syn-and-closure.md) compares three meanings of agreement. In one proposed reading, a pair at the end of two acts must be able to address the two distinct earlier pairs. Applying this rule everywhere forces a six-site prism in each connected component, even in an infinite system.
 
+[Reversing the inputs](formal/origins.md#does-reversing-the-inputs-recover-the-original-pair) tests whether the same two input pairs in opposite orders yield the same underlying pair. Local recognition and reciprocity force a pairing of the outputs. Two opposite squares show why that pairing can differ from the original even when every observer distinguishes the poles.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.

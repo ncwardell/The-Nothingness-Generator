@@ -20,3 +20,4 @@ import Proofs.Syn
 import Proofs.SynQuestions
 import Proofs.SynLocal
 import Proofs.Origins
+import Proofs.OutputPair

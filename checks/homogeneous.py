@@ -238,6 +238,49 @@ class Checks(unittest.TestCase):
             print(f'{n} sites: matching sets {weak}, distinct endpoint reports {strong}')
             self.assertEqual((weak, strong), {2:(4,0), 4:(24,0), 6:(168,8)}[n])
 
+    def test_output_pair(self):
+        # Recognition and replies imply invertibility (Origins.localModel
+        # and Syn.inverse). Fix the matching by naming, then try every
+        # permutation. Infer output mates from the data before using R³P.
+        for n, expected in [(2, (0, 0)), (4, (0, 0)), (6, (8, 8)), (8, (48, 0))]:
+            sites = range(n)
+            p = matching(n)
+
+            def records(r, mates):
+                label = [min(i, mates[i]) for i in sites]
+                result = {}
+                for a in sites:
+                    b, c = r[a], r[r[a]]
+                    u, v = label[a], label[b]
+                    if len({u, v, label[c]}) != 3:
+                        return None
+                    if u not in (label[c], label[r[mates[b]]]):
+                        return None
+                    self.assertNotIn((u, v), result)
+                    result[u, v] = c
+                return result
+
+            allowed = fixed = 0
+            for r in itertools.permutations(sites):
+                inputs = records(r, p)
+                if inputs is None:
+                    continue
+                allowed += 1
+                q = [None] * n
+                for (u, v), c in inputs.items():
+                    q[c] = inputs[v, u]
+                q = tuple(q)
+                self.assertTrue(all(q[q[x]] == x != q[x] for x in sites))
+                self.assertIsNotNone(records(r, q))
+                self.assertEqual(q, compose(r, compose(r, compose(r, p))))
+                self.assertIsNotNone(records(r, compose(r, p)))
+                # All passing examples through eight sites are connected.
+                self.assertEqual(orbit(r, 0) | orbit(r, p[0]), set(sites))
+                self.assertEqual(any(q[x] == p[x] for x in sites), q == p)
+                fixed += q == p
+            self.assertEqual((allowed, fixed), expected)
+            print(f'{n} sites: {allowed} pass local tests, {fixed} keep original pairs')
+
     def test_syn_viewpoint(self):
         # Longer closed rings and the two open rays agree at the middle.
         for size in range(3, 60):

@@ -47,3 +47,51 @@ In the prism, retaining the order selects one pole. Forgetting the order still d
 Let R advance around a square and P exchange opposite corners. Each two-step window contains three distinct sites and every pair can answer. Yet the record visits only two distinct pair addresses. The paths starting at 0 and 1 read the same first two addresses in opposite orders and both reach site 2. Distinguishing individuals in a record is too weak to guarantee separation.
 
 [Lean proofs](Proofs/Origins.lean) include the local equivalence (localModel), uniqueness (ordered and reversed), disjointness (separate), the output test (sameOutputIff, oppositeOutputs and dependenceIff) and both controls (openLine and Control.confluent).
+
+## Does reversing the inputs recover the original pair?
+
+**The two local tests force a unique pairing of the outputs. They leave open whether it is the original pairing.** This distinction matters for the [internality of relations](../03-the-grammar/04-internality-of-relations.md). Both pairings can be built inside the system from the same operations.
+
+Let P be the original mate operation and R the advance. Call the induced pairing Q. Given a starting site A, the forward output is C = R²A. The reverse path starts at P(RA), goes to PA and ends at D = R(PA). We require Q(C) = D. Using RPR = P twice gives
+
+$$
+R^3 P (R^2 A) = R(PA), \qquad \boxed{Q = R^3 P}.
+$$
+
+Every site occurs as C because R is invertible. This proves uniqueness for the specified reversal operation. Q respects every renaming preserving R and P. It pairs distinct sites, applying it twice restores the input, and switching from P to Q preserves both local tests. None of this uses the endpoint law. The Lean type named `Syn.Model` means the earlier observation assumptions, equivalent here to those two tests given pairing.
+
+For **the same original pair**, we need D = P(C), since the two paths cannot reach the same site. So over the whole system we need Q = P. Cancelling P gives exactly R³ = I. Calling both outputs a pair under Q would silently change the meaning of the original question.
+
+### A finite counterexample with a working witness
+
+Take two opposite four-cycles. The positive sites advance by one and the negative sites retreat by one, with indices modulo four. P changes the sign at the same index. The signs and indices are just names.
+
+| Order | First site | Second site | Output | Original pair index of output |
+|---|---|---|---|---|
+| 0 then 1 | (0, +) | (1, +) | (2, +) | 2 |
+| 1 then 0 | (1, −) | (0, −) | (3, −) | 3 |
+
+The original mate of (2, +) is (2, −). Its partner under reversal is (3, −). The system is connected by advances and mate exchanges, every site returns, and the two signs balance under either matching. Yet no original pair survives reversal.
+
+Even the [orbit witness](../10-experiments/topology/construction/08-the-bootstrap.md#what-can-the-third-node-actually-read) succeeds for both matchings. Every observer reaches exactly one member of each pair. In general, whenever this survey works for P, it works for Q. Advancing the mate three places leaves it on the same orbit. In fact the two structures then agree up to relabeling. Fix every site reachable from a reference and advance the other sites by three. This bijection preserves R and carries P to Q. An observer comparing both matchings on the **same named sites** can still tell them apart.
+
+The [independent enumeration](../checks/homogeneous.py) groups outputs by reversed input addresses before comparing with the formula. It fixes P by naming and tests every permutation R, which suffices because the local tests imply invertibility. These are labeled counts.
+
+| Sites | Pass both local tests | Also preserve P |
+|---:|---:|---:|
+| 2 | 0 | 0 |
+| 4 | 0 | 0 |
+| 6 | 8 | 8 |
+| 8 | 48 | 0 |
+
+Thus eight sites suffice for the smallest nonempty finite counterexample.
+
+### What would close the gap?
+
+Requiring R alone to admit only one compatible pairing rules out even the prism. Every shifted pairing RⁿP passes the same two tests, and RP differs from P everywhere. The uniqueness proved above refers specifically to reversing the inputs.
+
+There is a smaller proof obligation. **One** reversed encounter with the same original output address forces a three-step return at its starting site. The return propagates along R by advancing both sides and along P by R³PR³ = P. Thus a single such encounter forces agreement throughout its connected component. Separate components need their own justification.
+
+This gives a stopping point for the derivation. A reason to preserve one specific pair must come from an independent commitment. Pairing, local recognition, reciprocity, the orbit witness and agreement up to renaming all survive the square. Requiring one exact match in a connected system is already equivalent to the desired conclusion under these assumptions.
+
+[Lean proofs](Proofs/OutputPair.lean) include outputs, unique, shifted, fixedIff, sameSurvey, sameShape, squareCounterexample and connected.
