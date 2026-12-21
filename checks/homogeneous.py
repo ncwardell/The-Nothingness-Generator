@@ -65,6 +65,36 @@ class Checks(unittest.TestCase):
                     self.assertEqual({i, r[i], rr[i], p[i], r[p[i]], rr[p[i]]},
                                      set(ident))
 
+    def test_witness_policy(self):
+        # Normalize the witness to (0, +1). The target then has four possible
+        # relative positions outside the witness pair.
+        inputs = list(itertools.product((1, 2), (1, -1)))
+        legal = {trace(s)[-1]: s[0] for s in words(2)}
+        self.assertEqual(len(legal), 3)
+        trackers = []
+        symmetric = []
+        for actions in itertools.product('VD', repeat=4):
+            rule = dict(zip(inputs, actions))
+            if any(rule[z] != move for z, move in legal.items()):
+                continue
+            trackers.append(rule)
+            if all(rule[j, s] == rule[-j % 3, -s] for j, s in inputs):
+                symmetric.append(rule)
+        self.assertEqual(len(trackers), 2)
+        self.assertEqual(len(symmetric), 1)
+        self.assertEqual({k for k, v in symmetric[0].items() if v == 'D'},
+                         {(1, 1), (2, -1)})
+        # At an offset of one turn the weaker tracker just repeats that offset.
+        self.assertEqual({f[1, 1] for f in trackers}, {'V', 'D'})
+
+    def test_shared_boundary(self):
+        for a, b in itertools.product((0, 1), repeat=2):
+            blocks = ['VVVVVV', 'DVVDVV']
+            path = trace(blocks[a] + blocks[b])
+            self.assertEqual((path[6], path[4]), ((0, 1), (1, 1)))
+            self.assertEqual(path[7][1] != path[5][1], bool(b))
+            self.assertEqual((path[12], path[10]), ((0, 1), (1, 1)))
+
     def test_history_controls(self):
         for n, count in enumerate([1, 2, 3, 5, 8, 13, 21]):
             self.assertEqual(len(words(n)), count)

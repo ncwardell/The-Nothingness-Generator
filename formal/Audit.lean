@@ -28,7 +28,30 @@ run_cmd do
                 `Generator.Seeing.sameCounts, `Generator.Balance.cut,
                 `Generator.Balance.fixedTotal, `Generator.Balance.relative,
                 `Generator.Balance.distinguishes, `Generator.Balance.alternating,
-                `Generator.Balance.inverse, `Generator.Balance.unit] do
+                `Generator.Balance.inverse, `Generator.Balance.unit,
+                `Generator.Witness.twoApart,
+                `Generator.Witness.noStationary,
+                `Generator.Witness.recover,
+                `Generator.Witness.echo,
+                `Generator.Witness.update,
+                `Generator.Witness.invariant,
+                `Generator.Witness.uniqueDelay,
+                `Generator.Witness.generate,
+                `Generator.Timeline.forcedController,
+                `Generator.Timeline.extraPhase,
+                `Generator.Timeline.polar,
+                `Generator.Timeline.agrees,
+                `Generator.Timeline.equivalence,
+                `Generator.Timeline.lock,
+                `Generator.Timeline.existence,
+                `Generator.Timeline.uniqueWitness,
+                `Generator.Timeline.uniqueTarget,
+                `Generator.Timeline.dual,
+                `Generator.Timeline.samePast,
+                `Generator.Articulation.everyChoice,
+                `Generator.Articulation.boundary,
+                `Generator.Articulation.readBit,
+                `Generator.Articulation.faithful] do
     unless (env.find? name).any (·.isTheorem) do
       throwError "missing theorem {name}"
   logInfo m!"Checked dependencies of {total} theorem declarations (including generated lemmas)."

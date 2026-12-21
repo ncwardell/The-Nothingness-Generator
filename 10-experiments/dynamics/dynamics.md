@@ -13,6 +13,7 @@ When can a distinction be read again after an internal change? The substrate con
 1. [Collapse pressure](construction/01-collapse-pressure.md) asks when a distinction stays unavailable.
 2. [Two-node instability](construction/02-two-node-instability.md) tests whether complement exchange can supply a reference.
 3. [Minimum-cycle requirement](construction/03-minimum-cycle-requirement.md) derives two different lower bounds and exhibits their limits.
+4. [The internal witness](construction/04-the-internal-witness.md) tests what a moving reference can recover and what remains undetermined.
 
 ## Phase II — Fixed points
 

@@ -49,6 +49,9 @@ When those positions exhaust the system, R must close each triple. Crossing afte
 | [Histories](Proofs/Minimal.lean) | onlyRetrace, count | Actual two-step returns and the history count for every natural length at minimum size. |
 | [Seeing](Proofs/Seeing.lean) | Seeing.twoStep, mediated, openCount, allEdges, sameCounts | Given VV, VD, DV, the only two-edge DD path goes through V. Four endpoint pairs support five histories. Making DD primitive permits 2ⁿ strings. |
 | [Balance](Proofs/Balance.lean) | Balance.cut, fixedTotal, relative, distinguishes, alternating, inverse, unit | Integer balance and sign, reversibility and the quadratic sign flip for all integer k. The extra equality k − 1 = 0 selects k = 1. |
+| [Witness](Proofs/Witness.lean) | Witness.uniqueDelay, recover, invariant, generate | A unique universally safe fixed lag under no PP, and the converse with initialized feedback. |
+| [Timeline](Proofs/Timeline.lean) | Timeline.forcedController, extraPhase, equivalence, dual, samePast | [Assumptions and counterexamples](../10-experiments/dynamics/construction/04-the-internal-witness.md) for integer-indexed paths. |
+| [Articulation](Proofs/Articulation.lean) | Articulation.everyChoice, boundary, readBit, faithful | Distinct histories share both positions every six steps. A relative readout recovers arbitrary intervening bits. |
 
 The language result specifies a graph. Reading the second verse as reciprocal, and the fourth as a mediated self-reference at a different resolution, are interpretations. A one-letter history here can represent a move on the prism or a role in a word. Equal counts do not identify the two meanings.
 
