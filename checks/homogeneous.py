@@ -146,6 +146,57 @@ class Checks(unittest.TestCase):
             self.assertEqual((spaced, opened), (136, 8) if n == 6 else (0, 0))
             print(f'{n} sites, fixed matching: {spaced} spaced, {opened} split')
 
+    def test_renewal(self):
+        # No coverage, connectivity, or permutation filter. Answers are
+        # required only on a single returning orbit.
+        for n in (2, 4, 6):
+            sites = range(n)
+            p = matching(n)
+            passed = renewing = 0
+            for r in itertools.product(sites, repeat=n):
+                reached = [orbit(r, w) for w in sites]
+                if any(p[x] in reached[x] for x in sites):
+                    continue
+                starts = [x for x in sites if x in reached[r[x]] and r[r[x]] != x]
+                if not starts:
+                    continue
+                renewing += 1
+                self.assertGreaterEqual(n, 6)
+                answered = [r[r[y]] in (y, p[y]) or r[p[r[y]]] in (y, p[y])
+                            for y in sites]
+                if not any(all(answered[y] for y in reached[x]) for x in starts):
+                    continue
+                passed += 1
+                for y in sites:
+                    self.assertEqual(r[r[r[y]]], y)
+                    self.assertEqual(r[p[r[y]]], p[y])
+                    self.assertTrue(all((u in reached[y]) != (p[u] in reached[y])
+                                        for u in sites))
+            print(f'{n} sites: {renewing} self-tests with renewal, {passed} with replies')
+            self.assertEqual(passed, 8 if n == 6 else 0)
+
+    def test_lo_readings(self):
+        # Enumerate all invariant binary relations on (unordered pair, site)
+        # by assigning one bit per orbit of inputs under relabeling.
+        r = (1, 2, 0, 5, 3, 4)
+        p = matching(6)
+        group = [f for f in itertools.permutations(range(6))
+                 if compose(f, r) == compose(r, f) and compose(f, p) == compose(p, f)]
+        inputs = set(itertools.product(range(3), range(6)))
+        classes = {frozenset((f[w] % 3, f[x]) for f in group) for w, x in inputs}
+        self.assertEqual(sorted(map(len, classes)), [6, 6, 6])
+        off = sorted((w, x) for w, x in inputs if w != x % 3)
+        valid = set()
+        for bits in itertools.product((False, True), repeat=len(classes)):
+            read = {v: bit for cls, bit in zip(classes, bits) for v in cls}
+            self.assertTrue(all(read[w, w] == read[w, p[w]] for w in range(3)))
+            picks = sum(read[w, x] != read[w, p[x]] for w, x in off)
+            self.assertIn(picks, (0, len(off)))
+            if picks:
+                valid.add(tuple(read[key] for key in off))
+        toward = tuple(r[x] % 3 == w for w, x in off)
+        self.assertEqual(valid, {toward, tuple(not b for b in toward)})
+
     def test_reference(self):
         for n in (2, 4, 6):
             sites = range(n)

@@ -2,6 +2,8 @@
 
 **A moving witness can keep a distinction alive while losing access to its own starting point.** The [four-site example](#the-moving-target-trap) below separates those two demands. This page tests what happens when we require both repeatable access and an observation that does not depend on choosing a pole of the reference.
 
+[One renewing orbit](renewal.md) gives another route. It replaces the survey premise with local self-recognition, a nontrivial return and replies along that orbit. At minimum size the survey is recovered.
+
 ## What is given
 
 Every site x has one successor Rx and a distinct mate Px, with P(Px) = x. Write [x] for the unordered pair containing x. Following R zero or more times defines reachability. Use the [bootstrap's comparison](../10-experiments/topology/construction/08-the-bootstrap.md#what-can-the-third-node-actually-read) H(w,x), which asks whether x is reachable from w. A site reaches itself in zero steps. A trajectory never needs a prescribed length.

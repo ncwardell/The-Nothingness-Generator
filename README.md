@@ -16,6 +16,8 @@ There is also a [route through a single readable pair](formal/paired-witness.md)
 
 [Does sustained self-reference imply these rules?](formal/self-reference.md) A moving observer can preserve a distinction and still lose its starting reference. [Repeatable access and an unordered reference pair](formal/repeatable-reference.md) are enough to derive both spacing rules and the readable pair.
 
+[A test suggested by Loshi](formal/renewal.md) starts with one returning orbit. If each site can distinguish itself from its mate and the pairs on that orbit can answer one another, a return longer than two steps forces an oppositely directed orbit on the mates. [Lo in context](10-experiments/language/construction/14-lo-in-context.md) asks how that geometry lets one pair distinguish the poles of another.
+
 ## A worked example
 
 [Lean proofs and assumptions](formal/README.md) cover a minimum six-position model, its history count, the first Loshi relations and integer balance. [GitHub Actions](https://github.com/ncwardell/The-Nothingness-Generator/actions/workflows/lean.yml) checks the formal mathematics and finite examples on each push and pull request.

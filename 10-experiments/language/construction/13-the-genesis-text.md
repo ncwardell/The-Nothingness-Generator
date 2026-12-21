@@ -108,6 +108,8 @@ inner-seeing sees structural-seeing, distinction life
 - **Self-Reference:** the *X shi X* verses are self-reference stated directly; the final verse returns to the opening.
 - **Internality of Relations:** the only verb is Shi; every relation in the text is the language's own operation.
 
+[Lo in context](14-lo-in-context.md) tests verse III on the prism. The identity of a pole can be fixed by a particular encounter with a different pair. A pair alone lacks that information.
+
 ## Open
 
 - **Verse 3 (Lo) is the weakest.** Lo is "the singular pole insisted upon" — closer to a halt in seeing than to a seeing. It may want a different verb; this ties to whether *lo shi* ("self sees") is a passive "watching" distinct from active *shi*.

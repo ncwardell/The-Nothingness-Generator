@@ -82,6 +82,8 @@ L1–L4 specify this reconstruction. L5 extends the grammar for the Genesis text
 
 - **[13. The genesis text](construction/13-the-genesis-text.md)** — the creation sentence expanded to one verse per word; word order (L5) separates integers from phrases. Three verses proposed, not yet settled.
 
+- **[14. Lo in context](construction/14-lo-in-context.md)** — a proposed reading of verse III, with a proof of what an unordered pair can distinguish in the prism.
+
 ## Forced vs. chosen, in the lens of itself
 
 [Does the reply identify a pole?](../../formal/loshi.md) tests Genesis II at the level of pairs. The result depends on the meaning of the reply and cannot be inferred from the word counts.

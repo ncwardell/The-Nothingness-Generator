@@ -2,6 +2,8 @@
 
 [Genesis II](../10-experiments/language/construction/13-the-genesis-text.md) describes a distinction looking back. [Eklahk](../10-experiments/language/construction/04-eklahk.md) treats the two poles as a unit. [Lo](../10-experiments/language/construction/05-lo.md) names a particular identity. Can the relation between two pairs supply enough context to identify a pole?
 
+A [weaker route to the prism](renewal.md) removes the global survey assumption. [Lo in context](../10-experiments/language/construction/14-lo-in-context.md) applies the result to verse III.
+
 ## Two different readings
 
 The existing [word graph](Proofs/Seeing.lean) records V seeing V, V seeing D, and D seeing V. Its two roles stand for Vahk and distinction. They are not automatically two poles or two pairs of sites. Two triangles turning in the same direction reproduce the word counts at **every length**, including 1, 2, 3, 5, 8. Exchanging all poles is still a symmetry of those triangles. The grammar and the Fibonacci counts cannot by themselves establish an unordered reference.

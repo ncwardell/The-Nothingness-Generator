@@ -11,3 +11,5 @@ import Proofs.Separation
 import Proofs.Visibility
 import Proofs.Reference
 import Proofs.Loshi
+import Proofs.Renewal
+import Proofs.Lo
